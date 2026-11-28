@@ -31,9 +31,9 @@
     { ten: 'Kiếp Tài', tuKhoa: 'Ganh đua, xã giao, chiếm lĩnh', tichCuc: 'Thích ganh đua, cạnh tranh trong tập thể kể cả với người khác mình; năng động, dám làm, mạng lưới rộng.', tieuCuc: 'Liều lĩnh, tranh đoạt, hao tài vì bạn bè – hợp tác; “Kiếp tài đoạt tài”.', nhieu: 'Tiền đến rồi đi, dễ bị chia phần, cãi vã vì lợi ích; cẩn trọng hùn hạp.', thieu: 'Ít tinh thần cạnh tranh, ngại xã giao.', nghe: 'Quảng cáo, tuyển dụng, phát triển thương hiệu, bán hàng, thể thao, môi giới', lucThan: { nam: 'Anh chị em khác giới tính âm dương, đối thủ', nu: 'Anh chị em, đối thủ' } },
     { ten: 'Thực Thần', tuKhoa: 'Tạo tác, cảm thụ, đánh giá, hưởng thụ', tichCuc: 'Khả năng đánh giá, nhận xét; sáng tạo ôn hòa; cảm thụ ăn uống – hưởng thụ tinh tế. Thực thần chế Sát: trị được cả người nóng nảy, quyền uy.', tieuCuc: 'Cầu toàn, trì hoãn (phải thích thứ mình làm, phải diễn đạt trọn ý tưởng); năm gặp Thực thần dễ tăng cân.', nhieu: 'Trì hoãn, khó cam kết, tiền vận nhiều dự án thất bại để học – hậu vận thuận nhờ kinh nghiệm. Làm việc với họ nên đặt deadline xa và kiểm tra thường xuyên.', thieu: 'Khó biến kiến thức thành thực hành; ít thú vui, khó thư giãn.', nghe: 'Ẩm thực – sáng tạo công thức, bình luận, nghệ thuật, giáo dục, viết lách, dịch vụ trải nghiệm', lucThan: { nam: 'Con cháu (theo một số phái là cháu), học trò', nu: 'Con cái (đặc biệt con gái)' } },
     { ten: 'Thương Quan', tuKhoa: 'Phá cách, thách thức, tạo xu thế mới', tichCuc: 'Tạo tác để phá vỡ quy chuẩn thông thường, tạo xu hướng mới; tài năng biểu đạt, hùng biện, sáng tạo đột phá.', tieuCuc: 'Sách xưa không ưa – hay xem là “xấu tính”: thách thức, ngạo mạn, chống đối cấp trên (Thương quan kiến quan).', nhieu: 'Nặng tâm lý chống đối xã hội: hay đưa quan điểm ngược ngạo nghe có vẻ phá cách nhưng thực chất là chống đối; bất lợi trong việc được lòng người.', thieu: 'Ít dám phá khuôn, thiếu biểu đạt cá tính.', nghe: 'Nghệ thuật, sáng tạo nội dung, luật sư, phê bình, khởi nghiệp đổi mới, công nghệ đột phá, biểu diễn', lucThan: { nam: 'Con cái (theo một số phái), cấp dưới', nu: 'Con cái (đặc biệt con trai)' } },
-    { ten: 'Thiên Tài', tuKhoa: 'Cơ hội, đầu tư, buôn bán, hào phóng', tichCuc: 'Nhìn ra vì sao người ta trả tiền và ai sẽ trả; nhạy cơ hội, dám đầu tư – đầu cơ – kinh doanh mạo hiểm; hào phóng, giao tiếp rộng.', tieuCuc: 'Tiền vào nhanh ra nhanh, ham vui, phiêu lưu tài chính.', nhieu: 'Thiên Tài thành kỵ (buổi 20): cảm quan về giá trị lệch, sẵn sàng vay tiền để có thứ mình muốn, tin rằng việc gì cũng giải quyết được bằng tiền; đầu tư liều, dễ sa vào cờ bạc, dễ bị lừa, có nguy cơ phá sản. Số lượng Thiên Tài còn phản ánh mức ham muốn vật chất.', thieu: 'Ít nhạy bén kinh doanh, ngại rủi ro.', nghe: 'Kinh doanh, buôn bán (từ 2 Thiên Tài trở lên là đã nghĩ chuyện buôn bán – nên bắt đầu từ vốn nhỏ), đầu tư, sales, môi giới', lucThan: { nam: 'Cha; người tình', nu: 'Cha' } },
+    { ten: 'Thiên Tài', tuKhoa: 'Cơ hội, đầu tư, buôn bán, hào phóng', tichCuc: 'Nhìn ra vì sao người ta trả tiền và ai sẽ trả; nhạy cơ hội, dám đầu tư – đầu cơ – kinh doanh mạo hiểm; hào phóng, giao tiếp rộng.', tieuCuc: 'Tiền vào nhanh ra nhanh, ham vui, phiêu lưu tài chính.', nhieu: 'Thiên Tài thành kỵ (buổi 20): cảm quan về giá trị lệch, sẵn sàng vay tiền để có thứ mình muốn, tin rằng việc gì cũng giải quyết được bằng tiền; đầu tư liều, dễ sa vào cờ bạc, dễ bị lừa, có nguy cơ phá sản. Số lượng Thiên Tài còn phản ánh mức ham muốn vật chất.', thieu: 'Ít nhạy bén kinh doanh, ngại rủi ro.', nghe: 'Kinh doanh, buôn bán (từ 2 Thiên Tài trở lên là đã nghĩ chuyện buôn bán – nên bắt đầu từ vốn nhỏ), đầu tư, sales, môi giới', lucThan: { nam: 'Cha; bạn gái', nu: 'Cha' } },
     { ten: 'Chính Tài', tuKhoa: 'Thù lao xứng đáng, chăm chỉ, quản lý', tichCuc: 'Chăm chỉ, làm xong việc – miễn là rõ ràng tiền lương và thấy công sức bỏ ra xứng với thù lao; chủ động đề xuất cách làm hiệu quả; quản lý tốt cuộc sống cá nhân và tập thể.', tieuCuc: 'Tính toán, bảo thủ về tiền, quá thực dụng.', nhieu: 'Chính Tài thành kỵ (buổi 20): rắc rối từ lòng tham. Muốn kiểm soát mọi thứ, “không ra tiền thì không làm”; ôm nhiều việc cùng lúc nên kiệt sức; liên tục bỏ tiền học các khóa “kiếm tiền”; dễ tin biểu đồ, số liệu mà xuống tiền; quá nhiều thì keo kiệt. Cách cân bằng: Tỷ Kiếp (bạn bè, người tâm sự) hoặc Quan Sát (kỷ luật, làm công việc hỗ trợ).', thieu: 'Khó quản lý tài chính đều đặn; với nam có thể chậm duyên vợ.', nghe: 'Kế toán, tài chính, quản lý, hành chính, ngân hàng, kinh doanh ổn định', lucThan: { nam: 'Vợ', nu: 'Cha (buổi 20)' } },
-    { ten: 'Thất Sát', tuKhoa: 'Quyền uy, áp lực, dũng cảm, kỷ luật thép', tichCuc: 'Cam kết đến cùng, kể cả phải làm một mình; trực diện, thẳng thắn, dứt khoát, giải quyết vấn đề nhanh gọn; kiên cường, sẵn sàng đối đầu khó khăn (như tướng thời chiến); thích thử thách, cạnh tranh; dám nhận việc khó không ai dám làm. Thất Sát không phải dũng cảm từ đầu: người này thường từng trải qua cảm giác bị đe dọa an nguy (trụ chứa Thất Sát cho biết giai đoạn), và từ nỗi sợ mới sinh ra dũng cảm, nếu Nhật chủ vượng hoặc có Ấn sinh.', tieuCuc: 'Nóng nảy, áp đặt, chịu nhiều áp lực – bị chèn ép; sức khỏe “bình thường không bệnh, đùng phát phải cấp cứu”.', nhieu: 'Thất Sát quá nhiều (buổi 21): sống trong stress cao nên cực đoan, nghĩ chỉ có một cách, liều lĩnh, khó nghe phương án khác; cảnh giác quá mức, phản ứng gay gắt; mọi thứ đều khẩn cấp, ra lệnh dồn ép; có thể hiếu chiến, dùng mưu kế. Nhật chủ suy, không có Ấn và Tỷ Kiếp thì dễ đánh mất bản thân vì sợ hãi hoặc giận dữ. Cách cân bằng: Ấn hóa Sát (Chính Ấn tốt hơn Thiên Ấn), tức là một người mentor phân tích thực tế, có bằng chứng; hoặc Thực Thần chế Sát. Tập các môn tăng kiểm soát cơ thể như chạy bền, kiếm đạo. Muốn góp ý cho người Thất Sát thì trấn an họ trước. Những năm Ấn bị khắc thì dễ gây gổ, sự cố nặng hơn.', thieu: 'Ít áp lực nhưng có thể thiếu quyết liệt, thiếu kỷ luật.', nghe: 'Võ nghiệp, quân đội, thợ điện, lính cứu hỏa, bác sĩ phẫu thuật – cấp cứu, các việc phải thi hành, cam kết và chịu áp lực cao', lucThan: { nam: 'Con trai, cấp trên khắt khe', nu: 'Bạn trai, người tình; người quyền uy' } },
+    { ten: 'Thất Sát', tuKhoa: 'Quyền uy, áp lực, dũng cảm, kỷ luật thép', tichCuc: 'Cam kết đến cùng, kể cả phải làm một mình; trực diện, thẳng thắn, dứt khoát, giải quyết vấn đề nhanh gọn; kiên cường, sẵn sàng đối đầu khó khăn (như tướng thời chiến); thích thử thách, cạnh tranh; dám nhận việc khó không ai dám làm. Thất Sát không phải dũng cảm từ đầu: người này thường từng trải qua cảm giác bị đe dọa an nguy (trụ chứa Thất Sát cho biết giai đoạn), và từ nỗi sợ mới sinh ra dũng cảm, nếu Nhật chủ vượng hoặc có Ấn sinh.', tieuCuc: 'Nóng nảy, áp đặt, chịu nhiều áp lực – bị chèn ép; sức khỏe “bình thường không bệnh, đùng phát phải cấp cứu”.', nhieu: 'Thất Sát quá nhiều (buổi 21): sống trong stress cao nên cực đoan, nghĩ chỉ có một cách, liều lĩnh, khó nghe phương án khác; cảnh giác quá mức, phản ứng gay gắt; mọi thứ đều khẩn cấp, ra lệnh dồn ép; có thể hiếu chiến, dùng mưu kế. Nhật chủ suy, không có Ấn và Tỷ Kiếp thì dễ đánh mất bản thân vì sợ hãi hoặc giận dữ. Cách cân bằng: Ấn hóa Sát (Chính Ấn tốt hơn Thiên Ấn), tức là một người mentor phân tích thực tế, có bằng chứng; hoặc Thực Thần chế Sát. Tập các môn tăng kiểm soát cơ thể như chạy bền, kiếm đạo. Muốn góp ý cho người Thất Sát thì trấn an họ trước. Những năm Ấn bị khắc thì dễ gây gổ, sự cố nặng hơn.', thieu: 'Ít áp lực nhưng có thể thiếu quyết liệt, thiếu kỷ luật.', nghe: 'Võ nghiệp, quân đội, thợ điện, lính cứu hỏa, bác sĩ phẫu thuật – cấp cứu, các việc phải thi hành, cam kết và chịu áp lực cao', lucThan: { nam: 'Con trai, cấp trên khắt khe', nu: 'Bạn trai; người quyền uy' } },
     { ten: 'Chính Quan', tuKhoa: 'Trách nhiệm, liêm chính, danh dự, trật tự', tichCuc: 'Cam kết, kỷ luật, tuân thủ nội quy; liêm chính, công tâm, tiêu chuẩn đạo đức rõ ràng; khả năng kiềm chế bản thân; dùng quyền một cách ôn hòa, dựa trên cảm nhận của tập thể, yêu hòa bình, né xung đột không cần thiết (như Bao Công). Có động lực phấn đấu, thăng tiến, thi cử; có sức cuốn hút tự nhiên (charisma) khiến người khác nể và muốn đi theo.', tieuCuc: 'Câu nệ, sợ sai; lúc khó khăn có thể chọn cam chịu hoặc né tránh vì sợ thất bại, sợ làm hại người xung quanh. Ghét nói dối và hành vi trục lợi.', nhieu: 'Chính Quan quá nhiều hoặc áp đảo Nhật chủ (buổi 21): cứng nhắc với nguyên tắc, đè nén quan điểm và mong muốn cá nhân, chủ kiến giảm, dễ bị lợi dụng mà vẫn im lặng chịu đựng. Đến lúc thấy nguyên tắc vô nghĩa hay bất công thì sự liêm chính có thể sụp đổ, chuyển sang vô trách nhiệm, quan liêu. Cách cân bằng: có Ấn (người thầy, sự học), tức là hiểu vì sao có nguyên tắc để biết lúc nào nên tuân theo, lúc nào có thể phá khung.', thieu: 'Thiếu Quan Sát (xét cả đại vận): thiếu khả năng kiểm soát bản thân, khó kiềm chế sự ích kỷ, ý nghĩ chống đối hay ham muốn để theo kỷ luật. Với nữ: vẫn có thể có chồng, nhưng quan hệ ít chặt chẽ. Có can Ất thì bù được phần tính cách giống Chính Quan, nhưng không bù được sự việc, cơ hội.', nghe: 'Giám thị, hành chính nhân sự, công tố viên, chính trị gia, trainer, bảo an, công chức, quản lý', lucThan: { nam: 'Con gái, cấp trên', nu: 'Chồng' } },
     { ten: 'Thiên Ấn', tuKhoa: 'Trực giác, kiến thức độc lạ, dự đoán', tichCuc: 'Nhận biết thông tin hữu ích bằng trực giác; phân tích biểu tượng; dự đoán xu hướng thị trường; hợp huyền học, tâm linh, nghiên cứu.', tieuCuc: 'Khi là kỵ thần dễ hoang tưởng; tha thứ kiểu “cho qua, làm ngơ” – lâu dần sinh tác dụng phụ. Kiêu thần đoạt thực: thấy vấn đề người khác lờ đi và nói ra, bất lợi được lòng người.', nhieu: 'Cô độc, đa nghi, lý thuyết nhiều hành động ít; Nhật chủ vượng mà thêm Ấn thì trì trệ, overthinking.', thieu: 'Ít trực giác, khó học những thứ trừu tượng.', nghe: 'Huyền học, tâm lý, nghiên cứu, y học cổ truyền, phân tích thị trường, IT, nghệ thuật độc lập', lucThan: { nam: 'Mẹ (buổi 17: cả Chính Ấn và Thiên Ấn đều đại diện cho mẹ); thầy cô, trợ lý', nu: 'Mẹ (cả Chính Ấn và Thiên Ấn); thầy cô, trợ lý' } },
     { ten: 'Chính Ấn', tuKhoa: 'Học hỏi, bao dung, an toàn, che chở', tichCuc: 'Muốn học và học vào; coi trọng ổn định an toàn; đòi hỏi mọi thứ cụ thể rõ ràng; bao dung tha thứ nhờ phân tích và hiểu. Có Ấn thì gặp bệnh nhẹ hơn, dễ gặp người chỉ cách chữa, khi bị chèn ép có người bênh vực.', tieuCuc: 'Không thoải mái với mơ hồ; dựa dẫm, chậm hành động.', nhieu: 'Khi stress/tổn thương dễ rơi vào thế giới riêng, coi người thân như người lạ; Ấn ở trụ tháng: tiêu chuẩn cao, kiểm tra kỹ (làm cùng hơi mệt).', thieu: 'Không muốn học hoặc học khó vào; thiếu điểm tựa tinh thần.', nghe: 'Giáo dục, nghiên cứu, y tế, văn hóa, xuất bản, tư vấn, bất động sản (Ấn liên quan nhà cửa)', lucThan: { nam: 'Mẹ; thầy cô, người che chở', nu: 'Mẹ; thầy cô, người che chở' } }
@@ -70,8 +70,16 @@
     canKhacChi: '<b>Cái đầu</b> (Can khắc Chi – bị che phía trên): hoàn cảnh bên ngoài cản trở sự phát huy, nhất là <b>lúc mới khởi đầu</b> (không được ủng hộ, bị giới hạn, thiếu nguồn hàng…). Nếu kiên nhẫn và có nghị lực vượt qua thì vẫn phát triển tốt.',
     chiKhacCan: '<b>Tiệt cước</b> (Chi khắc Can – bị gạt chân): mọi việc đang thông thuận thì <b>đột ngột bị chặn ngang giữa đường</b>, có khi phải làm lại từ đầu. Người có cách này hay bất an, nhưng làm gì cũng cẩn trọng từng bước, khả năng thích nghi rất cao và tích lũy nhiều kinh nghiệm; cố chấp, ngang ngược khi gặp cảnh éo le thì dễ thất bại.'
   };
+  T.phaMaoNgoNamThang = 'Trên trụ năm–tháng: đường học tập, thi cử, thăng tiến không thuận.';
+  // Năm, vận Thất Sát khi Nhật chủ nhược (buổi 21): mức đánh giá theo hành không nói hết rủi ro này
+  T.satNhuoc = {
+    chung: '<b>Thất Sát khi thân nhược</b> (buổi 21): dễ gặp sự cố, thương tích, bị công kích hoặc áp lực cao, kể cả khi hành của giai đoạn này có lợi và mức đánh giá chung cao.',
+    coAn: 'Có Ấn đỡ nên sự cố thường nhẹ hơn, như một bài học.',
+    khongAn: 'Ấn đang ít nên càng cần cẩn thận.',
+    lam: 'Nên cẩn thận khi đi xe, khi vận động mạnh và cân nhắc bảo hiểm tai nạn.'
+  };
   T.canChiVan = {
-    canSinhChi: 'Vận <b>Phúc</b>: giai đoạn thuận, có thực lực lại gặp may, được bên ngoài nâng đỡ.',
+    canSinhChi: 'Vận <b>Phúc</b>: có thực lực lại gặp may, được bên ngoài nâng đỡ; mức đánh giá chung vẫn tùy hành của vận và các xung hợp ở trên.',
     chiSinhCan: 'Vận <b>Tải</b>: giai đoạn đi ra ngoài tìm cơ hội, đem nguồn lực chia sẻ – dễ gặp may bất ngờ.',
     dongHanh: 'Vận <b>Đồng thể</b>: thành quả đến từ thực lực, ít trông vào may mắn.',
     canKhacChi: 'Vận <b>Cái đầu</b>: lúc mới bắt đầu làm gì cũng hay bị cản trở, không được ủng hộ – kiên nhẫn vượt qua thì về sau vẫn phát triển tốt.',
@@ -173,7 +181,7 @@
     'Hợp với Nhật can: thể hiện rõ nhất, tính cách của bạn thay đổi theo tính chất của cặp hợp.',
     'Hợp với can trụ giờ: liên quan con cái, nhân sự, sản phẩm và đời sống tinh thần.'
   ];
-  T.canHopGhiChu = 'Hợp hóa <b>không làm mất hành</b> của hai can (buổi 24): nó tạo ra những tình huống khiến tính cách đổi đi, hành kết quả cho biết tính chất của sự thay đổi. Hai can chỉ “mất” khi bị khắc.';
+  T.canHopGhiChu = 'Hợp hóa <b>không làm mất hành</b> của hai can (buổi 24): nó tạo ra những tình huống khiến tính cách đổi đi, hành kết quả cho biết tính chất của sự thay đổi. Hai can chỉ “mất” khi bị khắc. Theo video bổ sung 006.2d–2e: chỉ hóa khi hành hóa thần đủ mạnh; hợp mà không hóa thì hai can ràng buộc nhau, cùng giảm lực.';
   // Quy luật can/chi khi so hai trụ ngày, hoặc trụ ngày với năm/vận (buổi 23)
   T.canChiSoSanh = {
     hoaKhac: 'Can hòa nhưng chi khắc: bên ngoài trông hài hòa, dễ chịu, bên trong có áp lực ngầm.',
@@ -225,7 +233,7 @@
   // ===== Lục phá =====
   T.pha = {
     '0-9': 'Tý–Dậu phá (Tứ chính): tình trạng THỪA MỨA do tương sinh quá mức (Kim sinh Thủy) – sinh chưa chắc là tốt; cảm xúc, suy nghĩ tràn ngập vượt sức kiểm soát.',
-    '3-6': 'Mão–Ngọ phá (Tứ chính, Mộc sinh Hỏa thừa mứa): tự gây áp lực cho bản thân một cách hà khắc; hối hận về lỗi quá khứ mà chưa thật sự đối diện (như Tony Stark). Trên trụ năm–tháng: đường học tập, thi cử, thăng tiến không thuận.',
+    '3-6': 'Mão–Ngọ phá (Tứ chính, Mộc sinh Hỏa thừa mứa): tự gây áp lực cho bản thân một cách hà khắc; hối hận về lỗi quá khứ mà chưa thật sự đối diện (như Tony Stark).',
     '1-4': 'Thìn–Sửu phá (Thổ): cảm giác môi trường sống – làm việc không đón nhận mình, “ghét mình”, nhân sự quay lưng với nguyên tắc của mình.',
     '7-10': 'Tuất–Mùi phá (Thổ): vấn đề nơi ở, gia đạo, môi trường làm việc; trên năm–tháng: đường thăng tiến và học tập không thuận (như Bill Gates gặp rắc rối cả khi đi học lẫn mới đi làm).',
     '2-11': 'Dần–Hợi phá (đồng thời hợp): cơ hội kèm đánh đổi; trên năm–tháng: đường thăng tiến, học tập không hoàn toàn thuận.',
@@ -327,6 +335,14 @@
     'Tướng Tinh': 'Nghiêm, có thần thái khiến người khác kính nể hoặc nể sợ; có quyền hành (đi với Quan Sát: đốc thúc, thi hành; đi với Tài: quyết định thu chi). Ở trụ năm: người ngoài thấy có uy; ở trụ tháng: uy nghiêm trong công việc. Từ 2 Tướng Tinh trở lên, nhất là từ 3: cái tôi rất cao, hay thị uy, dễ bị ác cảm (buổi 23).',
     'Kiếp Sát': 'Thông minh, có năng lực đạt điều mình muốn nhưng thiếu kiên nhẫn, có thể dùng sự thông minh để chèn ép người khác. Sự cố diễn ra nhanh: trộm, móc túi, bị gài bẫy, bị lừa. Đi với Thiên Ất/Thiên Đức: cuốn hút và biết dùng thông minh đúng chỗ. Cùng trụ Tỷ Kiếp: thích đồ có cồn. Cùng trụ Thất Sát: sự cố gây hao tổn, nhẹ hơn nếu có quý nhân, Ấn hoặc Thực Thương chế. Đi với Mão–Tuất hợp trong vận: phẫu thuật, có khi là thẩm mỹ (buổi 23, 24).',
     'Vong Thần': 'Vong Thần (buổi 23) nghe đáng sợ nhưng thiên về đầu óc: óc chiến lược, tư duy tốt, lý trí rất cao, khó bị cám dỗ bởi dục vọng – ở trụ ngày thường là người chung thủy; ở trụ tháng là người nghiện việc. Vong Thần nằm ở trụ nào thì người này hết mình cho lĩnh vực của trụ đó (trụ giờ: hết mình vì con, vì sản phẩm). Đi cùng Tử/Tuyệt hoặc thân nhược thì dễ lạnh lùng, mưu tính nhiều – “lý trí sử dụng họ”. Cùng Không Vong ở trụ tháng: dễ đột ngột mất việc.',
+    'Âm Chú Dương Thụ': 'Âm Chú Dương Thụ (video bổ sung 007.15): phúc ấm do ông bà, cha mẹ làm nhiều việc thiện âm thầm để lại. Cầu phúc dễ được, gặp chuyện xấu thường hóa lành; được xếp ngang hàng với Thiên Ất, Thiên Đức, Nguyệt Đức và Thiên Xá. Buổi 23 cũng nói người có sao này cầu nguyện hay linh ứng.',
+    'Tang Môn': 'Tang Môn (video bổ sung 007.27): báo những tin không vui như có tang, người thân ốm nặng, phá sản, thương tật. Đáng lưu ý nhất khi gặp ở lưu niên, nhất là cùng lúc có Dương Nhẫn, Tai Sát, Huyết Nhẫn. Khẩu quyết xưa: hành đang vượng thì sợ gặp Tang Môn. Chuyện của người thân còn tùy họ ở gần hay xa và lá số của chính họ; nguồn cũng nhấn mạnh không dùng sao này để đoán sống chết.',
+    'Điếu Khách': 'Điếu Khách (video bổ sung 007.27): cùng nhóm với Tang Môn – tin không vui như có tang, ốm nặng, hao tổn, thương tật, đáng lưu ý khi gặp ở lưu niên. Khẩu quyết xưa: hành đang suy thì sợ gặp Điếu Khách. Chuyện của người thân còn tùy họ ở gần hay xa và lá số của chính họ; không dùng để đoán sống chết.',
+    'Câu Sát': 'Câu Sát (video bổ sung 007.29): “câu” là dính líu – dễ bị kéo vào chuyện dây dưa, không rõ ràng. Thân mạnh thì thành người sáng dạ, khéo léo, giỏi luật lệ; thân yếu thì dễ vướng rắc rối về pháp luật, kỷ luật. Có đủ cả Câu và Giảo thì dễ kiện tụng, hao tài. Đi với Hồng Diễm: dễ vướng thị phi tình cảm (buổi 22).',
+    'Giảo Sát': 'Giảo Sát (video bổ sung 007.29): “giảo” là ràng buộc – dễ bị kéo vào chuyện dây dưa, không rõ ràng. Thân mạnh thì thành người sáng dạ, khéo léo, giỏi luật lệ; thân yếu thì dễ vướng rắc rối về pháp luật, kỷ luật. Có đủ cả Câu và Giảo thì dễ kiện tụng, hao tài.',
+    'Huyết Nhẫn': 'Huyết Nhẫn (video bổ sung 007.30, buổi 22): liên quan va quẹt, đổ máu, phẫu thuật; có hai Huyết Nhẫn thì càng rõ. Thân nhược dễ ứng vào đại vận có Huyết Nhẫn. Có Thiên Ất, Thiên Đức, Nguyệt Đức, hoặc Chính Ấn ở chi ngày, chi tháng thì nếu phải phẫu thuật sẽ gặp bác sĩ giỏi và mau lành.',
+    'Quan Phù': 'Quan Phù (còn gọi Ngũ Quỷ, video bổ sung 007.31): chủ về tranh tụng, kiện cáo. Lưu niên gặp Quan Phù dễ có chuyện liên quan pháp luật. Ở trụ ngày thì kiện cáo dễ liên quan bạn đời; ở trụ giờ dễ liên quan con cái. Đi cùng Dương Nhẫn thì cần đặc biệt cẩn trọng giấy tờ, pháp lý.',
+    'Cách Giác': 'Cách Giác (video bổ sung 007.31): hung tinh chủ về tranh tụng, bị cáo, tương tự Quan Phù. Đáng lưu ý khi lá số thân nhược mà Thất Sát vượng, hoặc Thực Thương vượng, hoặc có Dương Nhẫn, rồi gặp năm mang chữ Cách Giác.',
     'Tai Sát': 'Tai họa bất ngờ, kiện tụng, thương tích; cần cẩn trọng khi di chuyển.',
     'Cô Thần': 'Cảm giác không được thấu hiểu, muốn không gian riêng, có góc nhìn riêng (độc đáo hoặc lập dị); ít nhiều có chuyện buồn trong tình cảm, không nhất thiết ly hôn. Trụ năm: người ngoài thấy khó gần, họ hàng ít gần gũi; trụ tháng: ít gần anh em bạn bè; trụ giờ: cô đơn về tinh thần, khó gần con. Mặt tốt: tập trung học tập, sự nghiệp (buổi 22).',
     'Quả Tú': 'Hay cảm thấy mình bị bỏ rơi, người khác không thích mình; có chuyện buồn trong tình cảm, không nhất thiết ly hôn. Vị trí theo trụ giống Cô Thần. Mặt tốt: tập trung học tập, sự nghiệp (buổi 22).',
@@ -356,7 +372,7 @@
     'Thiên Xá': 'Thiên Xá (buổi 23): gặp kiện tụng, bị phạt, bị kiểm tra thường được tha; bản thân cũng dễ bỏ qua, vị tha hơn. Hóa giải mạnh các việc về pháp luật và tranh cãi giữa người với người.',
     'Tam Kỳ Quý Nhân': 'Tam kỳ quý nhân: tài năng xuất chúng, tư duy độc đáo, dễ thành danh; nếu kèm Từ quán, Học đường là tổ hợp học thuật rất mạnh.'
   };
-  T.saoTot = ['Ngũ Phú', 'Thiên Ất Quý Nhân', 'Thái Cực Quý Nhân', 'Văn Xương', 'Quốc Ấn Quý Nhân', 'Phúc Tinh Quý Nhân', 'Phúc Đức', 'Phúc Tinh (ngày sinh)', 'Lục Tú', 'Nhật Quý', 'Đa Mưu', 'Tam Đài Quý Nhân', 'Lộc Thần', 'Kim Dư', 'Học Đường', 'Từ Quán', 'Tướng Tinh', 'Hồng Loan', 'Thiên Hỷ', 'Thiên Đức Quý Nhân', 'Nguyệt Đức Quý Nhân', 'Thiên Y', 'Thiên Xá', 'Tam Kỳ Quý Nhân'];
+  T.saoTot = ['Ngũ Phú', 'Thiên Ất Quý Nhân', 'Thái Cực Quý Nhân', 'Văn Xương', 'Quốc Ấn Quý Nhân', 'Phúc Tinh Quý Nhân', 'Âm Chú Dương Thụ', 'Phúc Đức', 'Phúc Tinh (ngày sinh)', 'Lục Tú', 'Nhật Quý', 'Đa Mưu', 'Tam Đài Quý Nhân', 'Lộc Thần', 'Kim Dư', 'Học Đường', 'Từ Quán', 'Tướng Tinh', 'Hồng Loan', 'Thiên Hỷ', 'Thiên Đức Quý Nhân', 'Nguyệt Đức Quý Nhân', 'Thiên Y', 'Thiên Xá', 'Tam Kỳ Quý Nhân'];
 
   // ===== Cách cục =====
   T.cachCuc = {
@@ -375,6 +391,60 @@
     'Tòng Sát': 'Tòng Sát cách: Nhật chủ thuận theo Quan Sát – thành công trong tổ chức quyền lực, biết phục tùng để được trọng dụng.',
     'Chuyên Vượng': 'Chuyên Vượng cách: một khí độc vượng – cá tính cực mạnh, chuyên sâu; thuận thế thì thành tựu lớn, nghịch thế thì gãy.'
   };
+  // ===== Video bổ sung (kênh Tự Học Bát Tự Tứ trụ Tử Bình) =====
+  // Cung mệnh (001b): ý nghĩa theo địa chi của cung mệnh, Tý → Hợi
+  T.cungMenh = [
+    'chí khí lớn, dễ giàu có, cao quý',
+    'dễ phải xa quê, trước gian nan sau mới tốt',
+    'thông minh, trung niên dễ có quyền chức',
+    'trọng nghĩa khinh tài, trong sạch, cao thượng nhưng có phần kiêu',
+    'việc làm hay thay đổi, lắm mưu nhiều kế',
+    'sự nghiệp văn chương sáng lạn',
+    'vinh hoa, thanh nhàn, yên vui',
+    'bôn ba vất vả, rời quê tự lập',
+    'dễ thấy cô đơn; với nữ, tình duyên dễ trắc trở',
+    'thẳng thắn, dễ chuốc thị phi',
+    'đa tài đa nghề, dễ dãi, hay theo số đông',
+    'nhân từ, nhanh nhẹn, thích giúp người'
+  ];
+  // Loại dụng thần (002)
+  T.dungThanLoai = {
+    thongQuan: '<b>Thông quan</b>: hai hành đang khắc nhau, dùng hành ở giữa để nối, biến khắc thành sinh.',
+    phu: '<b>Phù</b>: Nhật chủ yếu nên được nâng đỡ; khi Quan Sát mạnh, dùng Ấn (hóa Sát sinh thân) tốt hơn dùng Tỷ Kiếp đối đầu.',
+    uc: '<b>Ức</b>: Nhật chủ mạnh nên được kiềm bớt bằng Quan Sát, hoặc tiết bớt bằng Thực Thương, Tài.',
+    thuanThe: '<b>Thuận thế</b>: một hành quá mạnh, chống lại như lấy trứng chọi đá, nên thuận theo thế đó.',
+    dieuHau: '<b>Điều hậu</b>: sinh mùa quá lạnh hoặc quá nóng, dùng Hỏa sưởi ấm hoặc Thủy làm mát.'
+  };
+  // Phúc, Tải, Song thể, Che đầu, Tiết cước: ảnh hưởng lực của can và chi trong trụ (004b, 004c)
+  T.canChiLuc = {
+    canSinhChi: 'Lực: can yếu đi, chi mạnh lên.',
+    chiSinhCan: 'Lực: can mạnh lên, chi yếu đi.',
+    dongHanh: 'Lực: cả can và chi cùng mạnh lên.',
+    canKhacChi: 'Lực: cả can và chi đều giảm, chi giảm nhiều hơn.',
+    chiKhacCan: 'Lực: cả can và chi đều giảm.'
+  };
+  // Lục hợp: hợp trợ, hợp chế, hợp thương, bế khí (006.3c2); khóa theo cặp chi nhỏ–lớn
+  T.lucHopLoai = {
+    '0-1': 'Hợp chế: Kỷ trong Sửu khắc Quý trong Tý. Bế khí: Kim trong kho Sửu bị khóa, gặp năm xung mới mở.',
+    '2-11': 'Hợp trợ: Hợi sinh cho Dần, Hợi yếu đi. Hợp thương: Nhâm trong Hợi khắc Bính trong Dần.',
+    '3-10': 'Hợp chế: Ất trong Mão khắc Mậu trong Tuất. Bế khí: Hỏa trong kho Tuất bị khóa, gặp năm Thìn hoặc Dậu xung mới mở.',
+    '4-9': 'Hợp trợ: Thìn sinh cho Dậu, Thìn yếu đi. Hợp thương: Tân trong Dậu khắc Ất trong Thìn. Bế khí: Thủy trong kho Thìn bị khóa.',
+    '5-8': 'Hợp chế: Bính trong Tỵ khắc Canh trong Thân (Kim, Thủy vượng thì ngược lại). Hợp thương: Nhâm trong Thân khắc Bính trong Tỵ.',
+    '6-7': 'Hợp trợ: Ngọ sinh cho Mùi, Ngọ yếu đi. Bế khí: Mộc trong kho Mùi bị khóa.'
+  };
+  // Ám hợp (006.3d1, 006.3d2)
+  T.amHopChi = ['1-2', '6-11', '2-6', '0-5', '5-9', '3-8'];
+  T.amHopTru = ['0-6', '3-11', '4-0', '7-5', '8-6', '9-5'];
+  T.amHop = 'Ám hợp: bề ngoài không hợp nhưng bên trong hợp nhau – có sự gắn bó, quý mến thầm kín giữa người hoặc việc của hai trụ.';
+  // Kỵ thần (buổi 17–21, 24, 25): khi hành kỵ lấn át, nhóm thập thần tương ứng biểu hiện theo chiều cực đoan
+  T.kyNhom = [
+    'Tỷ Kiếp thành kỵ: cái tôi cao, khó hợp tác, dễ hao tài vì bạn bè, hùn hạp, cạnh tranh.',
+    'Thực Thương thành kỵ: hao sức, cầu toàn, trì hoãn; dễ chống đối, nói quá thẳng làm mất lòng.',
+    'Tài thành kỵ: rắc rối từ lòng tham – ôm nhiều việc đến kiệt sức, đầu tư liều, dễ tin số liệu mà xuống tiền (buổi 20).',
+    'Quan Sát thành kỵ: áp lực, căng thẳng, dễ cực đoan; dễ vướng thủ tục, pháp lý và mệt về sức khỏe (buổi 21).',
+    'Ấn thành kỵ: nghĩ nhiều làm ít, trì trệ, ỷ lại; Thiên Ấn thành kỵ dễ suy diễn, hoang tưởng (buổi 17, 19).'
+  ];
+  T.kyGioiThieu = 'Kỵ thần là hành làm lá số lệch thêm – thường là hành đang thừa mứa (buổi 24). Dụng, hỷ thần mạnh lên thì mọi việc nghiêng về hài hòa; kỵ thần mạnh lên thì dễ nghiêng về cực đoan. Không cần né tránh tuyệt đối, chỉ cần biết để điều hòa.';
   // Thiếu nhóm thập thần (buổi 21): theo thứ tự Tỷ Kiếp, Thực Thương, Tài, Quan Sát, Ấn
   T.thieuNhom = [
     'Thiếu chính kiến, tầm nhìn cá nhân; khó nhận ra hình ảnh của mình trong mắt người khác; khó gắn kết sâu với bạn bè.',

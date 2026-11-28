@@ -51,10 +51,10 @@
     ['Phúc Đức', 'dễ thấy đủ đầy, biến trở ngại thành nhân duyên.'], ['Phúc Tinh (ngày sinh)', 'trung niên có vận may về tiền, giỏi tạo quan hệ.'], ['Phúc Tinh Quý Nhân', 'khéo cư xử, có nhiều quan hệ tốt.'], ['Lộc Thần', 'có nhân duyên tốt, làm tốt thì được thưởng.'], ['Ngũ Phú', 'kiếm được tiền nhờ quan hệ với người có tài, có địa vị.'],
     ['Văn Xương', 'thông minh, thuận lợi học hành.'], ['Từ Quán', 'học một môn tới thông thạo.'], ['Học Đường', 'ham học, có khiếu viết và sáng tác.'], ['Quốc Ấn Quý Nhân', 'may mắn thăng tiến, nhưng dễ tự ái về công việc.'], ['Thái Cực Quý Nhân', 'ham học, được tôn trọng, có duyên huyền học.'],
     ['Tướng Tinh', 'có uy, khiến người khác nể.'], ['Lục Tú', 'có một tài năng ưu tú trong công việc.'], ['Nhật Quý', 'có đạo đức, được quý mến lâu dài.'], ['Đa Mưu', 'giỏi tư duy và chiến lược.'], ['Thiên Xá', 'gặp chuyện phạt, kiện thường được bỏ qua.'], ['Thiên Y', 'có bệnh hay tìm được thuốc hay, giỏi tìm giải pháp cho người khác.'],
-    ['Hồng Loan', 'nói chuyện có duyên, người khác thích tâm sự với bạn.'], ['Thiên Hỷ', 'lạc quan, làm người khác an tâm.'], ['Kim Dư', 'hay được đưa đón, có duyên môi giới.']
+    ['Hồng Loan', 'nói chuyện có duyên, người khác thích tâm sự với bạn.'], ['Thiên Hỷ', 'lạc quan, làm người khác an tâm.'], ['Kim Dư', 'hay được đưa đón, có duyên môi giới.'], ['Âm Chú Dương Thụ', 'có phúc ấm của ông bà, gặp chuyện xấu thường hóa lành.']
   ];
   var SAO_XAU = [
-    ['Thập Ác Đại Bại', 'có tài nhưng dễ bùng nổ khi nhịn quá lâu; không có nghĩa là người ác.'], ['Kình Dương', 'xông xáo, tiên phong; cẩn thận va chạm, thương tích.'], ['Kiếp Sát', 'thông minh, thiếu kiên nhẫn; cẩn thận sự cố nhanh như trộm, lừa.'], ['Thiên Ách – Thiên Sát', 'dễ bị đổ việc lên đầu, nhận quá nhiều trách nhiệm.'], ['Tai Sát', 'cẩn trọng khi di chuyển.'], ['Tức Thần', 'để ý đường hô hấp.'],
+    ['Thập Ác Đại Bại', 'có tài nhưng dễ bùng nổ khi nhịn quá lâu; không có nghĩa là người ác.'], ['Kình Dương', 'xông xáo, tiên phong; cẩn thận va chạm, thương tích.'], ['Kiếp Sát', 'thông minh, thiếu kiên nhẫn; cẩn thận sự cố nhanh như trộm, lừa.'], ['Thiên Ách – Thiên Sát', 'dễ bị đổ việc lên đầu, nhận quá nhiều trách nhiệm.'], ['Huyết Nhẫn', 'cẩn thận va quẹt; nếu phải phẫu thuật, có quý nhân thì mau lành.'], ['Quan Phù', 'dễ vướng chuyện giấy tờ, kiện cáo; nên rõ ràng pháp lý.'], ['Cách Giác', 'dễ vướng tranh chấp, kiện cáo; nên rõ ràng pháp lý.'], ['Câu Sát', 'dễ bị kéo vào chuyện dây dưa, không rõ ràng.'], ['Giảo Sát', 'dễ bị ràng buộc vào chuyện dây dưa, không rõ ràng.'], ['Tang Môn', 'năm gặp sao này nên quan tâm sức khỏe người thân.'], ['Điếu Khách', 'năm gặp sao này nên quan tâm sức khỏe người thân.'], ['Tai Sát', 'cẩn trọng khi di chuyển.'], ['Tức Thần', 'để ý đường hô hấp.'],
     ['Nguyên Thần', 'có giai đoạn lên xuống thất thường, dễ vướng thị phi hoặc hao tổn.'], ['Thiên La', 'dễ vướng việc dây dưa, tranh cãi.'], ['Địa Võng', 'dễ sa vào tình thế khó thoát ra.'], ['Thiên La Địa Võng (Thìn–Tuất)', 'hay thấy bị ràng buộc, nhưng kiên trì.'], ['Nhật Phá', 'dễ bất ổn trong gia đạo, nội bộ, hay cảnh giác.'], ['Thoái Thần', 'thăng tiến cực hơn người khác.'],
     ['Không Vong', 'khó kiểm soát việc của trụ đó; không phải là mất trụ.'], ['Thiên Không', 'dễ vỡ mộng nếu kỳ vọng quá cao; nên sống thực tế.'], ['Vong Thần', 'rất lý trí, có chiến lược; có lúc thấy hụt hẫng.'], ['Cô Thần', 'hay thấy chưa được thấu hiểu, cần không gian riêng.'], ['Quả Tú', 'hay thấy mình bị bỏ rơi.'], ['Cô Loan Sát', 'tình cảm dễ cô quạnh, nên chủ động vun đắp.'], ['Âm Dương Sai Thác', 'chuyện tình cảm thường khó như ý hoàn toàn.'],
     ['Đào Hoa', 'cuốn hút tự nhiên, nhưng dễ phức tạp chuyện tình cảm.'], ['Hồng Diễm', 'dễ thương, cởi mở, dễ rung động.'], ['Dịch Mã', 'hay di chuyển, thay đổi.'], ['Hoa Cái', 'thích nghiên cứu trừu tượng, tâm linh, hay ở một mình.'], ['Khôi Cang', 'thông minh, có uy, tính cương.'], ['Kim Thần', 'cương nghị, quyết đoán.']
@@ -137,11 +137,21 @@
       '<span class="cb-chip xau"><small>Kỵ thần</small>' + dt.ky.map(tag).join(' ') + '</span></div>';
     var kq = 'Hành giúp bạn cân bằng nhất là ' + tag(dt.dung) + (hy.length ? ', tiếp đến là ' + hy.map(tag).join(', ') : '') + '.';
     if (dt.ky.indexOf(nhieu) >= 0) kq += ' Khi hành ' + tag(nhieu) + ' lấn át, ' + THUA[nhieu] + '.';
-    return the('dung-than', 'Vượng suy & Dụng thần', 'Vượng suy là sức gánh của bạn, không phải điểm tốt xấu của lá số. Dụng thần là hành giúp bạn cân bằng nhất, hỷ thần là hành hỗ trợ, kỵ thần là hành nên hạn chế.',
+    var html = the('dung-than', 'Vượng suy & Dụng thần', 'Vượng suy là sức gánh của bạn, không phải điểm tốt xấu của lá số. Dụng thần là hành giúp bạn cân bằng nhất, hỷ thần là hành hỗ trợ, kỵ thần là hành nên hạn chế.',
       kq, 'Mức sức của bạn là ' + ls.vuongSuy.muc + '. ' + sucLuc + ' Lá số nhiều hành ' + tag(nhieu) + ' nhất (' + pct[nhieu].toFixed(0) + '%).',
       viecTheoSuc(ls.vuongSuy.muc) + ' Thêm hành ' + tag(dt.dung) + ' vào đời sống một cách vừa phải: ' + h.hoatDong.toLowerCase() + '. Màu hợp: ' + h.mau.toLowerCase() + '. Hướng hợp: ' + h.huong + '. Nghề gần với hành này: ' + h.nghe.toLowerCase() + '.', chip);
+    return html.replace('<button class="cb-link"', kyThanCB(ls) + '<button class="cb-link"');
   }
 
+  function kyThanCB(ls) {
+    var dt = ls.dungThan;
+    return '<div class="cb-dong cb-ky"><b>Nên hạn chế (kỵ thần)</b>' + dt.ky.map(function (k, i) {
+      var c = BT.lg.kyThanChiTiet(ls, k, i === 0);
+      return '<p>' + tag(k) + ': ' + THUA[k].charAt(0).toUpperCase() + THUA[k].slice(1) + ' khi hành này lấn át. ' +
+        (c.nam.length ? 'Năm cần để ý: ' + c.nam.slice(0, 3).map(function (x) { return x.split(' (')[0]; }).join(', ') + '. ' : '') +
+        c.ra + '</p>';
+    }).join('') + '<p class="cb-chu">Không cần né tuyệt đối, chỉ cần biết để điều hòa.</p></div>';
+  }
   // ===== Thập thần =====
   function thapThan(ls) {
     var ds = xepGiam(ls.nhom), n = NHOM[ds[0][1]], thieu = [], lam;
@@ -170,9 +180,13 @@
     if (tot.length) kq += ' Điểm thuận: ' + tot.slice(0, 2).map(ve).join('; ') + '.';
     return the('tu-tru', 'Tứ trụ & Tương tác can chi', 'Lá số gồm 4 trụ Năm, Tháng, Ngày, Giờ. Mỗi trụ ứng với một mảng đời sống và một giai đoạn.',
       kq, ban.length || tot.length ? 'Các địa chi trong lá số tương tác với nhau, và mảng đời sống của hai trụ đó chịu ảnh hưởng.' : '',
-      ban.length ? 'Xung khắc không hẳn là xấu, mà là chỗ bạn hay gặp bài học. Hãy kiên nhẫn hơn ở các mảng đời sống trên.' : 'Giữ sự hài hòa này bằng cách chăm sóc đều các mảng đời sống.', '<ul class="cb-tom">' + hang + '</ul>');
+      ban.length ? 'Xung khắc không hẳn là xấu, mà là chỗ bạn hay gặp bài học. Hãy kiên nhẫn hơn ở các mảng đời sống trên.' : 'Giữ sự hài hòa này bằng cách chăm sóc đều các mảng đời sống.', '<ul class="cb-tom">' + hang + cungMenhCB(ls) + '</ul>');
   }
 
+  function cungMenhCB(ls) {
+    var cm = BT.lg.cungMenh(ls);
+    return cm ? '<li><b>Cung mệnh ' + gz(cm.can, cm.chi) + '</b>: ' + T.cungMenh[cm.chi] + '.</li>' : '';
+  }
   // ===== Thần sát =====
   function thanSat(ls) {
     var gom = {}, ten = ['Năm', 'Tháng', 'Ngày', 'Giờ'];
@@ -234,6 +248,8 @@
     return 'Can mang ' + ve(cs.CAN_HANH[c]) + ', chi mang ' + ve(cs.CHI_HANH[b]) + '; chi tác động sâu và lâu hơn can.';
   }
 
+  function lyDoSat(sat) { return 'Giai đoạn này có Thất Sát (áp lực, sự cố) trong khi sức của bạn đang cần được nâng đỡ. ' + (sat.coAn ? T.satNhuoc.coAn : T.satNhuoc.khongAn); }
+
   // ===== Đại vận =====
   function daiVan(ls) {
     var y = new Date().getFullYear(), ds = ls.daiVan.ds, idx = 0;
@@ -246,9 +262,11 @@
     var chua = y < t.namBatDau;
     var kq = (chua ? 'Đại vận đầu tiên từ năm ' + t.namBatDau + ' ' : 'Giai đoạn ' + t.namBatDau + '–' + (t.namBatDau + 9) + ' ') + gd.kq;
     if (t.can === 9) kq += ' Đây còn là giai đoạn dễ thay đổi rất nhiều, có người như đổi tính hẳn.';
+    var satV = BT.lg.satKhiNhuoc(ls, t.can, t.chi), lamV = gd.lam;
+    if (satV) { kq += ' Giai đoạn này cũng cần cẩn thận hơn về an toàn.'; lamV += ' ' + T.satNhuoc.lam; }
     return the('dai-van', 'Đại vận', 'Đại vận là các giai đoạn 10 năm, mỗi giai đoạn mang một màu sắc riêng và có thể làm bạn thay đổi tính cách, năng lực.',
-      kq, 'Đại vận này là ' + gz(t.can, t.chi) + '. ' + lyDoHanh(ls, t.can, t.chi),
-      gd.lam, '<div class="cb-nam-hang dv">' + hang + '</div>');
+      kq, 'Đại vận này là ' + gz(t.can, t.chi) + '. ' + lyDoHanh(ls, t.can, t.chi) + (satV ? ' ' + lyDoSat(satV) : ''),
+      lamV, '<div class="cb-nam-hang dv">' + hang + '</div>');
   }
 
   // ===== Lưu niên =====
@@ -257,6 +275,8 @@
     var gd = GIAI_DOAN[nhomCua(cs.thapThan(ls.nhatChu, tn.can))];
     var kq = 'Năm ' + y + ' ' + gd.kq, lam = gd.lam;
     var vs = 'Năm ' + y + ' là năm ' + gz(tn.can, tn.chi) + '. ' + lyDoHanh(ls, tn.can, tn.chi);
+    var satN = BT.lg.satKhiNhuoc(ls, tn.can, tn.chi, BT.ls.daiVanTaiNam(ls, y));
+    if (satN) { kq += ' Năm này cũng cần cẩn thận hơn về an toàn.'; lam += ' ' + T.satNhuoc.lam; vs += ' ' + lyDoSat(satN); }
     var ngay = dg.qh.filter(function (x) { return x.tang === 'chi' && x.b === 2; });
     if (dg.qh.some(function (x) { return x.tang === 'tru' && x.q.loai === 'thienkhacdiaxung'; })) { kq += ' Cảm xúc có thể xáo trộn, có lúc thấy nhiều điều trái với suy nghĩ của mình.'; lam += ' Nên có người tin cậy để trò chuyện.'; vs += ' Năm này đối nghịch mạnh với một trụ trong lá số.'; }
     if (ngay.some(function (x) { return ['xung', 'hai', 'pha', 'hinh', 'tuhinh'].indexOf(x.q.loai) >= 0; })) { kq += ' Quan hệ với người thân thiết dễ căng thẳng.'; lam += ' Hãy kiên nhẫn hơn với người bạn đời.'; vs += ' Chữ của năm xung khắc với chi ngày sinh.'; }
@@ -264,7 +284,8 @@
     var hang = '';
     for (var i = 0; i < 5; i++) {
       var tt = BT.ls.truNam(y + i), r = BT.lg.danhGiaTru(ls, tt.can, tt.chi);
-      hang += '<div class="cb-nam ' + r.lop + '"><b>' + (y + i) + '</b><small>' + cs.CAN[tt.can] + ' ' + cs.CHI[tt.chi] + '</small><span>' + r.muc + '</span></div>';
+      var satH = BT.lg.satKhiNhuoc(ls, tt.can, tt.chi, BT.ls.daiVanTaiNam(ls, y + i));
+      hang += '<div class="cb-nam ' + r.lop + '"><b>' + (y + i) + '</b><small>' + cs.CAN[tt.can] + ' ' + cs.CHI[tt.chi] + '</small><span>' + r.muc + (satH ? ' · để ý an toàn' : '') + '</span></div>';
     }
     return the('luu-nien', 'Lưu niên', 'Lưu niên là từng năm. Năm tác động ngắn hơn đại vận, nhưng rõ khi nó xung hoặc hợp với lá số. Mức đánh giá chỉ là xu hướng để chuẩn bị.', kq, vs, lam, '<div class="cb-nam-hang">' + hang + '</div>');
   }

@@ -80,7 +80,20 @@
       if (mod(Y.chi + 7, 12) === b) add('Thiên Ách – Thiên Sát', 'chi năm');
       if (mod(Y.chi + 3, 12) === b) add('Tức Thần', 'chi năm');
       if (mod(Y.chi + 1, 12) === b) add('Thiên Không', 'chi năm');
+      // Video bổ sung: Tang Môn tiến 2, Điếu Khách lùi 2 từ chi năm (007.27); Huyết Nhẫn (007.30); Quan Phù tiến 4 (007.31)
+      if (mod(Y.chi + 2, 12) === b) add('Tang Môn', 'chi năm');
+      if (mod(Y.chi - 2, 12) === b) add('Điếu Khách', 'chi năm');
+      if (mod(10 - Y.chi, 12) === b) add('Huyết Nhẫn', 'chi năm');
+      if (mod(Y.chi + 4, 12) === b) add('Quan Phù', 'chi năm');
+      // Câu Giảo (007.29): dương nam, âm nữ tiến 3 là Câu, lùi 3 là Giảo; âm nam, dương nữ thì ngược lại
+      var thuan = (yS % 2 === 0) === (ls.gioiTinh === 'nam');
+      if (mod(Y.chi + (thuan ? 3 : -3), 12) === b) add('Câu Sát', 'chi năm');
+      if (mod(Y.chi + (thuan ? -3 : 3), 12) === b) add('Giảo Sát', 'chi năm');
     }
+    // Cách Giác (007.31): chi ngày tiến 2
+    if (viTri !== 'Ngày' && mod(D.chi + 2, 12) === b) add('Cách Giác', 'chi ngày');
+    // Âm Chú Dương Thụ (007.15): tính theo chi tháng – Tý→Dần, Sửu→Sửu, Dần→Tý, Mão→Hợi, … Hợi→Mão
+    if (viTri !== 'Tháng' && mod(2 - M.chi, 12) === b) add('Âm Chú Dương Thụ', 'chi tháng');
     tamHopSao.forEach(function (p) {
       if (BANG[p[0]][gy] === b || BANG[p[0]][gd] === b) add(p[1], 'chi năm/ngày');
     });

@@ -321,7 +321,8 @@
       var s = mod(M.can + (thuan ? i : -i), 10), b = mod(M.chi + (thuan ? i : -i), 12);
       var t = taoTru(s, b, ls.nhatChu, 'Đại vận');
       t.tuoiBatDau = tuoiKhoi + (i - 1) * 10;
-      t.namBatDau = ls.input.y + Math.round(t.tuoiBatDau);
+      // Năm khởi vận = năm của (ngày sinh + số tuổi khởi vận); làm tròn dễ lệch 1 năm (video bổ sung 001e)
+      t.namBatDau = ls.input.y + Math.floor((Date.UTC(ls.input.y, ls.input.m - 1, ls.input.d) - Date.UTC(ls.input.y, 0, 1)) / 31557600000 + t.tuoiBatDau);
       t.stt = i;
       ds.push(t);
     }
