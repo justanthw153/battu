@@ -75,7 +75,7 @@
 
   // ===== Tổng quan =====
   function tongQuan(ls) {
-    var c = CAN[ls.nhatChu], dt = ls.dungThan, muc = [['tong-quan', 'Tổng quan'], ['nhat-chu', 'Nhật chủ'], ['ngu-hanh', 'Ngũ hành'], ['dung-than', 'Dụng thần'], ['thap-than', 'Thập thần'], ['tu-tru', 'Tứ trụ'], ['than-sat', 'Thần sát'], ['hon-nhan', 'Tình cảm'], ['su-nghiep', 'Sự nghiệp'], ['suc-khoe', 'Sức khỏe'], ['dai-van', 'Đại vận'], ['luu-nien', 'Lưu niên']];
+    var c = CAN[ls.nhatChu], dt = ls.dungThan, muc = [['tom-tat', 'Tóm tắt'], ['tong-quan', 'Tổng quan'], ['nhat-chu', 'Nhật chủ'], ['ngu-hanh', 'Ngũ hành'], ['dung-than', 'Dụng thần'], ['thap-than', 'Thập thần'], ['tu-tru', 'Tứ trụ'], ['than-sat', 'Thần sát'], ['hon-nhan', 'Tình cảm'], ['su-nghiep', 'Sự nghiệp'], ['suc-khoe', 'Sức khỏe'], ['dai-van', 'Đại vận'], ['luu-nien', 'Lưu niên']];
     var nh = xepGiam(ls.nhom)[0][1];
     var ten = (ls.input.ten || '').replace(/[<>&"]/g, '');
     return '<section class="card cb-dau" id="cb-tong-quan"><h2>Tổng quan ' + (ten ? (/^lá số/i.test(ten) ? ten : 'lá số của ' + ten) : 'lá số') + '</h2>' + ngaySinh(ls) + bangTru(ls) +
@@ -86,6 +86,72 @@
       '<nav class="cb-muc">' + muc.map(function (m) { return '<a href="#cb-' + m[0] + '">' + m[1] + '</a>'; }).join('') + '</nav>' +
       '<div class="cb-hd"><button type="button" class="btn ghost" id="cb-luu">Lưu lá số</button><button type="button" class="btn ghost" id="cb-in">In / PDF</button></div>' +
       '<p class="cb-chu">Đây là xu hướng để tham khảo; lựa chọn của bạn mới là điều quyết định.</p></section>';
+  }
+  // ===== Tóm tắt về bạn: 5 ý theo hình ảnh khu vườn, dựng từ cùng kết quả tính của lá số =====
+  // Theo thứ tự hành Mộc, Hỏa, Thổ, Kim, Thủy
+  var HINH = ['cây', 'nắng', 'đất', 'kim loại, sản vật', 'nước'];
+  var NHOM_Y = [
+    'coi trọng anh em, bạn bè, đồng nghiệp, hay đứng ra lo cho tập thể',
+    'có tài thể hiện, làm ra sản phẩm, cách diễn đạt riêng',
+    'thực tế, nhạy với cơ hội và tiền bạc',
+    'có trách nhiệm, kỷ luật, chịu được áp lực',
+    'ham học, được người đi trước nâng đỡ'
+  ];
+  var TIET_CHE = [
+    'ôm nhiều kế hoạch cùng lúc; cố chấp với ý mình; nóng vội vươn lên',
+    'nóng vội, bốc đồng; làm đến cạn sức rồi mới nghỉ',
+    'ôm đồm, giữ khư khư cách làm cũ; an toàn quá mức, chần chừ; ngồi một chỗ, ít vận động, ít đổi môi trường',
+    'khắt khe với mình và người; cứng nhắc; nói thẳng quá mức',
+    'lan man, khó tập trung; cảm xúc dồn dập; đổi ý quá nhanh'
+  ];
+  var VIEC = [
+    'học cái mới, giáo dục, phát triển con người, khởi xướng',
+    'truyền cảm hứng, thể hiện, xuất hiện trước đám đông',
+    'quản lý, giữ nền, xây dựng, chăm sóc',
+    'phân tích, trình bày, tư vấn, làm sản phẩm chuẩn xác',
+    'kết nối, giao tiếp, giao dịch, làm việc với dòng chảy'
+  ];
+  var CHOT = [
+    'học hỏi, phát triển điều mới',
+    'được thể hiện mình, truyền cảm hứng',
+    'xây nền vững, chăm lo cho người khác',
+    'làm ra sản phẩm chuẩn xác, trình bày rõ ràng',
+    'kết nối, giữ mọi thứ lưu thông'
+  ];
+  function tomTat(ls) {
+    var dt = ls.dungThan, pct = ls.nguHanh.pct, dh = cs.CAN_HANH[ls.nhatChu], c = CAN[ls.nhatChu];
+    var hy = [].concat(dt.hy === undefined || dt.hy === null ? [] : dt.hy), tot = [dt.dung].concat(hy);
+    var xep = xepGiam(pct), nhieu = xep[0][1], it = xep[4][1];
+    var nhomCuaHanh = function (h) { return mod(h - dh, 5); };
+    var y = [];
+    // 1. Hành nổi bật nhất
+    y.push('<b>1. Hành nổi bật nhất: ' + tag(nhieu) + '.</b> Bạn là ' + c.anh + ' (' + cs.CAN[ls.nhatChu] + ' ' + cs.HANH[dh] + ')' +
+      (nhieu === dh ? ', quanh mình lại nhiều ' + cs.HANH[nhieu] + ', nên “cái tôi” vững, làm việc có nền, đáng tin; ' + NHOM_Y[0] + '.'
+        : '; trong lá số nhiều ' + cs.HANH[nhieu] + ' (' + HINH[nhieu] + ') nhất, nên bạn ' + NHOM_Y[nhomCuaHanh(nhieu)] + '.'));
+    // 2. Điểm tốt: những hành có lợi đang có mặt
+    var co = tot.filter(function (h) { return pct[h] >= 7 && h !== nhieu; });
+    var diem = co.map(function (h) { return tag(h) + ' (' + HINH[h] + '): ' + NHOM_Y[nhomCuaHanh(h)] + '.'; });
+    var thang = ls.tru[1].chi, dong = [11, 0, 1].indexOf(thang) >= 0, he = [5, 6, 7].indexOf(thang) >= 0;
+    if (dong && pct[1] >= 5 && dt.ky.indexOf(1) < 0) diem.push('Sinh mùa đông, có chút ' + HINH[1] + ' là vừa đủ.');
+    if (he && pct[4] >= 5 && dt.ky.indexOf(4) < 0) diem.push('Sinh mùa hè, có ' + HINH[4] + ' là quý.');
+    var tuSinh = ls.tuongTac.filter(function (x) { return x.tang === 'chi' && (x.q.loai === 'banhop' || x.q.loai === 'luchop') && x.q.hanh === dt.dung; })[0];
+    if (tuSinh) diem.push('Bên trong lá số còn tự sinh thêm ' + tag(dt.dung) + ' (' + cs.CHI[tuSinh.x] + '–' + cs.CHI[tuSinh.y] + '), nên điều bạn cần nhất được nuôi đều.');
+    y.push('<b>2. Điểm tốt.</b> ' + (diem.length ? diem.join(' ') : 'Các hành có lợi cho bạn còn mỏng – hãy chủ động bồi đắp theo ý 4.'));
+    // 3. Điều cần để ý: hành đang thừa và kỵ thần
+    var k = dt.ky[0];
+    y.push('<b>3. Điều cần để ý: ' + (k === nhieu ? 'đang thừa ' : 'hành dễ làm bạn lệch là ') + tag(k) + '.</b> ' + THUA[k].charAt(0).toUpperCase() + THUA[k].slice(1) + '. Lá số cần ' + (k === nhieu ? 'tiêu bớt ' + cs.HANH[k] + ' chứ không cần đắp thêm' : 'giữ ' + cs.HANH[k] + ' ở mức vừa phải') + ', nên tiết chế: ' + TIET_CHE[k] + '.');
+    // 4. Hợp với: dụng thần và hỷ thần
+    y.push('<b>4. Hợp với.</b> ' + tag(dt.dung) + ' (hành cần nhất): ' + VIEC[dt.dung] + '.' + (hy.length ? ' ' + hy.map(function (h) { return tag(h) + ' (bổ trợ): ' + VIEC[h] + '.'; }).join(' ') : ''));
+    // 5. Hành thiếu
+    if (pct[it] < 8) {
+      var loai = tot.indexOf(it) >= 0 ? 'nên bổ sung' : (dt.ky.indexOf(it) >= 0 ? 'không cần bổ sung' : 'không đáng lo');
+      y.push('<b>5. Hơi thiếu ' + tag(it) + ': ' + loai + '.</b> Thiếu ' + cs.HANH[it] + ' thì ' + THIEU[it] + '. ' +
+        (loai === 'nên bổ sung' ? 'Đây lại là hành có lợi cho bạn, nên thêm vào đời sống: ' + T.hanh[it].hoatDong.toLowerCase() + '.'
+          : (loai === 'không cần bổ sung' ? 'Hành này không có lợi cho lá số, nên không cần thêm.' : 'Cân bằng của bạn đến từ ' + cs.HANH[dt.dung] + ', chỉ cần để ý thêm một chút.')));
+    } else y.push('<b>5. Các hành đều có mặt.</b> Không hành nào thiếu hẳn; điều quan trọng là giữ cho hành có lợi đủ mạnh.');
+    var chot = 'Bạn là ' + c.anh + ', sống tốt nhất khi ' + CHOT[dt.dung] + (hy.length ? ' – và khi ' + CHOT[hy[0]] : '') + '.';
+    return '<article class="cb-the cb-tomtat" id="cb-tom-tat"><h3>Tóm tắt về bạn</h3><ul class="cb-tom">' + y.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ul>' +
+      '<p class="cb-kq cb-chot">' + chot + '</p><p class="cb-chu">Đọc 5 ý này trước; các mục bên dưới giải thích chi tiết từng phần.</p></article>';
   }
   function ngaySinh(ls) {
     var i = ls.input, so = function (n) { return (n < 10 ? '0' : '') + n; };
@@ -291,7 +357,7 @@
   }
 
   function html(ls) {
-    return tongQuan(ls) + banThan(ls) + nguHanh(ls) + dungThan(ls) + thapThan(ls) + tuTru(ls) + thanSat(ls) + tinhCam(ls) + congViec(ls) + sucKhoe(ls) + daiVan(ls) + luuNien(ls);
+    return tongQuan(ls) + tomTat(ls) + banThan(ls) + nguHanh(ls) + dungThan(ls) + thapThan(ls) + tuTru(ls) + thanSat(ls) + tinhCam(ls) + congViec(ls) + sucKhoe(ls) + daiVan(ls) + luuNien(ls);
   }
   BT.cb = { html: html };
 })();
