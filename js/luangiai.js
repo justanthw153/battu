@@ -152,12 +152,18 @@
     }
     var anNoi = an.length ? 'Phần ẩn bên trong: ' + an.map(function (x) { return 'chi ' + x.chi + ' ở trụ ' + x.tru + ' là ' + (x.am ? 'âm' : 'dương') + ' nhưng chứa ' + x.can.join(', ') + ' là ' + (x.am ? 'dương' : 'âm'); }).join('; ') + '.'
       : 'Các can ẩn trong địa chi đều cùng âm dương với trụ của mình.';
-    return { loai: loai, noi: noi, an: anNoi, thuan: du && (!A.length || !D.length) ? (A.length ? 'am' : 'duong') : null };
+    // Theo hành (video bổ sung): Mộc, Hỏa dương; Kim, Thủy âm; Thổ trung gian
+    var pc = ls.nguHanh.pct, hD = Math.round(pc[0] + pc[1]), hA = Math.round(pc[3] + pc[4]), hT = 100 - hD - hA;
+    var hN = cs.CAN_HANH[ls.nhatChu], n4 = hN === 2 ? 4 : (hN < 2 ? 0 : 2) + ls.nhatChu % 2;
+    var lech = hD >= 70 ? 'rất trội dương' : (hA >= 70 ? 'rất trội âm' : (Math.abs(hD - hA) < 15 ? 'khá cân bằng' : (hD > hA ? 'nghiêng về dương' : 'nghiêng về âm')));
+    var theoHanh = { nhom: T.amDuong.nhom[n4], cau: 'Dương (Mộc, Hỏa) ' + hD + '%, âm (Kim, Thủy) ' + hA + '%, trung gian (Thổ) ' + hT + '%: ' + lech + '.',
+      nhatChu: 'Nhật chủ ' + cs.CAN[ls.nhatChu] + ' ' + cs.HANH[hN] + ' thuộc nhóm <b>' + T.amDuong.nhom[n4].toLowerCase() + '</b>. ' + T.amDuong.nhomY[n4] };
+    return { theoHanh: theoHanh, loai: loai, noi: noi, an: anNoi, thuan: du && (!A.length || !D.length) ? (A.length ? 'am' : 'duong') : null };
   }
   function amDuongHtml(ls) {
     var a = amDuong(ls), T1 = T.amDuong, y = [a.noi, a.an, T1.songHanh];
     if (a.thuan) y.push(T1.thuan, T1[a.thuan]);
-    return '<h4>Âm dương của lá số: ' + a.loai + '</h4>' + li(y);
+    return '<h4>Âm dương của lá số: ' + a.loai + '</h4>' + li(y) + '<h4>Âm dương theo hành (video bổ sung, kênh Minh Đức Huyền Học)</h4>' + li([a.theoHanh.cau, a.theoHanh.nhatChu, T1.bang, T1.khacNhau]);
   }
 
   function nguHanh(ls) {

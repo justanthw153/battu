@@ -74,6 +74,12 @@
   // Năm, vận Thất Sát khi Nhật chủ nhược (buổi 21): mức đánh giá theo hành không nói hết rủi ro này
   // Âm dương: buổi 1 (song hành) và buổi 3 (thuần âm, thuần dương); phần tính cách riêng từng loại không phải lời thầy
   T.amDuong = {
+    // Video bổ sung (kênh Minh Đức Huyền Học, 24/12/2026): xét âm dương theo HÀNH, khác cách đếm chữ của thầy
+    nhom: ['Dương trong dương', 'Âm trong dương', 'Dương trong âm', 'Âm trong âm', 'Trung gian'],
+    nhomY: ['Cả hành lẫn can đều dương: hướng lên, rõ ràng, tỏa sáng.', 'Hành dương nhưng can âm: vẫn hướng lên, theo cách mềm và kín hơn.',
+      'Hành âm nhưng can dương: bề ngoài trầm, bên trong vẫn có sức vươn lên.', 'Cả hành lẫn can đều âm: kín đáo, sâu, ẩn bên trong.', 'Thổ đứng giữa âm và dương.'],
+    bang: 'Bốn nhóm: Giáp, Bính là dương trong dương; Ất, Đinh là âm trong dương; Canh, Nhâm là dương trong âm; Tân, Quý là âm trong âm. Mậu, Kỷ thuộc Thổ, ở giữa.',
+    khacNhau: 'Hai cách hiểu khác nhau: thầy đếm chữ âm hay dương, video xét theo hành. Vì vậy một lá số thuần theo cách này có thể không thuần theo cách kia.',
     songHanh: 'Âm và dương luôn song hành (buổi 1): thầy lấy ví dụ một người nói rất nhiều, nhìn như toàn dương, nhưng bên trong phải có phần tĩnh lặng thì mới vừa nói vừa nắm bắt được xung quanh.',
     thuan: 'Thầy nói trường hợp thuần âm, thuần dương hiếm và “khó ở”: người xung quanh khó ở với họ, họ cũng khó ở với người khác (buổi 3). Tính theo can chi thì khoảng 1 trong 8 lá số là thuần, nên đừng vội kết luận chỉ từ điểm này.',
     duong: '<i>Tham khảo, không phải lời thầy:</i> thuần dương thường thẳng, nhanh, chủ động, dễ nóng và khó dừng lại. Nên dành lúc yên tĩnh và lắng nghe nhiều hơn.',

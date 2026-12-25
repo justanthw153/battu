@@ -176,7 +176,7 @@
   // ===== Ngũ hành =====
   function amDuongCB(ls) {
     var a = BT.lg.amDuong(ls);
-    return '<div class="kc-chac"><b>Âm dương của lá số:</b> ' + a.loai + '<p>' + a.noi + '</p>' + (a.thuan ? '<p>' + T.amDuong.thuan + '</p><p>' + T.amDuong[a.thuan] + '</p>' : '<p>Ai cũng có cả hai mặt: âm là phần tĩnh, kín đáo; dương là phần động, lộ ra ngoài.</p>') + '</div>';
+    return '<div class="kc-chac"><b>Âm dương của lá số:</b> ' + a.loai + '<p>' + a.noi + '</p>' + (a.thuan ? '<p>' + T.amDuong.thuan + '</p><p>' + T.amDuong[a.thuan] + '</p>' : '<p>Ai cũng có cả hai mặt: âm là phần tĩnh, kín đáo; dương là phần động, lộ ra ngoài.</p>') + '<p><b>Theo hành</b> (video bổ sung): ' + a.theoHanh.cau + ' ' + a.theoHanh.nhatChu + '</p></div>';
   }
   function nguHanh(ls) {
     var pct = ls.nguHanh.pct, dt = ls.dungThan, xep = xepGiam(pct), nhieu = xep[0][1], it = xep[4][1], tot = [dt.dung].concat(dt.hy === undefined || dt.hy === null ? [] : dt.hy);
