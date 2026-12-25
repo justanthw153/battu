@@ -384,6 +384,6 @@
 
   BT.ls = {
     lapLaSo: lapLaSo, taoTru: taoTru, diemHanh: diemHanh, tuongTacVoiLaSo: tuongTacVoiLaSo,
-    truNam: truNam, daiVanTaiNam: daiVanTaiNam, TEN_TIET: TEN_TIET
+    tinhVuongSuy: tinhVuongSuy, tinhDungThan: tinhDungThan, truNam: truNam, daiVanTaiNam: daiVanTaiNam, TEN_TIET: TEN_TIET
   };
 })();

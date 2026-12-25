@@ -72,6 +72,13 @@
   };
   T.phaMaoNgoNamThang = 'Trên trụ năm–tháng: đường học tập, thi cử, thăng tiến không thuận.';
   // Năm, vận Thất Sát khi Nhật chủ nhược (buổi 21): mức đánh giá theo hành không nói hết rủi ro này
+  // Âm dương: buổi 1 (song hành) và buổi 3 (thuần âm, thuần dương); phần tính cách riêng từng loại không phải lời thầy
+  T.amDuong = {
+    songHanh: 'Âm và dương luôn song hành (buổi 1): thầy lấy ví dụ một người nói rất nhiều, nhìn như toàn dương, nhưng bên trong phải có phần tĩnh lặng thì mới vừa nói vừa nắm bắt được xung quanh.',
+    thuan: 'Thầy nói trường hợp thuần âm, thuần dương hiếm và “khó ở”: người xung quanh khó ở với họ, họ cũng khó ở với người khác (buổi 3). Tính theo can chi thì khoảng 1 trong 8 lá số là thuần, nên đừng vội kết luận chỉ từ điểm này.',
+    duong: '<i>Tham khảo, không phải lời thầy:</i> thuần dương thường thẳng, nhanh, chủ động, dễ nóng và khó dừng lại. Nên dành lúc yên tĩnh và lắng nghe nhiều hơn.',
+    am: '<i>Tham khảo, không phải lời thầy:</i> thuần âm thường kín, tinh tế, bền bỉ, dễ giữ trong lòng và nghĩ nhiều. Nên nói ra điều mình nghĩ và vận động ngoài trời.'
+  };
   T.satNhuoc = {
     chung: '<b>Thất Sát khi thân nhược</b> (buổi 21): dễ gặp sự cố, thương tích, bị công kích hoặc áp lực cao, kể cả khi hành của giai đoạn này có lợi và mức đánh giá chung cao.',
     coAn: 'Có Ấn đỡ nên sự cố thường nhẹ hơn, như một bài học.',
