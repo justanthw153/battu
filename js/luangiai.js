@@ -492,31 +492,24 @@
       thieu.push(dong);
     }
     if (thieu.length) out += '<h4>Thập thần khuyết (buổi 21)</h4>' + li(thieu);
-    // Theo vị trí
+    // Theo vị trí: mỗi trụ một mục, gộp câu ngắn theo thập thần với phần giảng kỹ (buổi 17–21)
     var pos = [];
     ls.tru.forEach(function (t, i) {
-      if (!t || i === 2) return;
-      var x = T.thapThanTru[t.thapThanCan][VI_TRI[i]];
-      if (x) pos.push('<b>' + ttName(t.thapThanCan) + ' ở can ' + VI_TRI[i] + '</b> (' + cs.CAN[t.can] + '): ' + x);
-    });
-    ls.tru.forEach(function (t, i) {
       if (!t) return;
-      var k = t.tangCan[0].thapThan, x = T.thapThanTru[k][VI_TRI[i]];
-      if (x) pos.push('<b>' + ttName(k) + ' tàng ở chi ' + VI_TRI[i] + '</b> (' + cs.CHI[t.chi] + '): ' + x);
-    });
-    out += '<h4>Thập thần theo vị trí</h4>' + li(pos);
-    var sau = [];
-    ls.tru.forEach(function (t, i) {
-      if (!t) return;
-      var ks = (i === 2 ? [t.tangCan[0].thapThan] : [t.thapThanCan, t.tangCan[0].thapThan]).filter(function (k, x, a) { return a.indexOf(k) === x; });
-      ks.map(function (k) { return Math.floor(k / 2); }).filter(function (n, x, a) { return a.indexOf(n) === x; }).forEach(function (n) {
-        var o = T.nhomTru[n][i], cung = ks.filter(function (k) { return Math.floor(k / 2) === n; });
-        var rieng = cung.filter(function (k) { return o[1 + k % 2]; }).map(function (k) { return cung.length > 1 ? ttName(k) + ': ' + o[1 + k % 2] : o[1 + k % 2]; });
-        var chu = [o[0]].concat(rieng).filter(Boolean).join(' ');
-        if (chu) sau.push('<b>' + cung.map(ttName).join(', ') + ' ở trụ ' + VI_TRI[i] + '</b>: ' + chu);
+      var nguon = {}, ks = [];
+      var them = function (k, o) { if (!nguon[k]) { nguon[k] = []; ks.push(k); } nguon[k].push(o); };
+      if (i !== 2) them(t.thapThanCan, 'can ' + cs.CAN[t.can]);
+      them(t.tangCan[0].thapThan, 'tàng ở chi ' + cs.CHI[t.chi]);
+      var daChung = {}, dong = [];
+      ks.forEach(function (k) {
+        var n = Math.floor(k / 2), o = T.nhomTru[n][i], y = [(T.thapThanTru[k] || {})[VI_TRI[i]]];
+        if (!daChung[n]) { daChung[n] = 1; y.push(o[0]); }
+        y.push(o[1 + k % 2]);
+        dong.push('<b>' + ttName(k) + '</b> (' + nguon[k].join(', ') + '): ' + y.filter(Boolean).join(' '));
       });
+      pos.push('<b>Trụ ' + VI_TRI[i] + '</b>' + li(dong));
     });
-    out += '<h4>Từng trụ theo bài giảng (buổi 17–21)</h4>' + li(sau);
+    out += '<h4>Thập thần theo từng trụ (gồm bài giảng buổi 17–21)</h4>' + li(pos);
     var co = function (t, k) { return t && ((t.viTri !== 'Ngày' && t.thapThanCan === k) || t.tangCan[0].thapThan === k); };
     var kieu = [], thuc = [];
     ls.tru.forEach(function (t, i) { if (t) { if (t.thapThanCan === 8 && i !== 2 || t.tangCan[0].thapThan === 8) kieu.push(i); if (t.thapThanCan === 2 && i !== 2 || t.tangCan[0].thapThan === 2) thuc.push(i); } });
