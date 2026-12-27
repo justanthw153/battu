@@ -47,8 +47,8 @@
     3: { Năm: 'Tuổi nhỏ bướng bỉnh, có thể bất đồng với ông bà, cha mẹ.', Tháng: 'Dễ va chạm cấp trên, hợp nghề sáng tạo/tự do hơn làm công chức.', Ngày: 'Tình cảm vợ chồng dễ có tranh luận gay gắt.', Giờ: 'Con cái thông minh nhưng cá tính; sản phẩm mang tính phá cách.' },
     4: { Năm: 'Tổ nghiệp có tiền, được hưởng tài lộc gia đình.', Tháng: 'Nhạy cơ hội kinh doanh, kiếm tiền qua nhiều nguồn.', Ngày: 'Nhạy cơ hội tiền bạc, gia đình có nhiều nguồn thu (với nam: duyên tình phong phú).', Giờ: 'Về già có nguồn thu từ đầu tư, con cái làm kinh doanh.' },
     5: { Năm: 'Gia đình nề nếp, tài chính ổn định từ nhỏ.', Tháng: 'Sự nghiệp ổn định, thu nhập đều, giỏi quản lý.', Ngày: 'Coi trọng sự thực tế, rõ ràng và ổn định trong hôn nhân; giỏi giữ tiền cho gia đình (với nam: vợ đảm đang, giữ tiền).', Giờ: 'Tích lũy tốt về già, tài sản tiết kiệm bền vững.' },
-    6: { Năm: 'Tuổi nhỏ chịu áp lực/kỷ luật nghiêm từ gia đình.', Tháng: 'Môi trường làm việc khắc nghiệt, cấp trên nghiêm; hợp ngành đòi hỏi bản lĩnh.', Ngày: 'Nữ: chồng cá tính mạnh, quyết liệt; bản thân chịu nhiều áp lực.', Giờ: 'Con cái có chí lớn nhưng khó bảo; về già vẫn nhiều trách nhiệm.' },
-    7: { Năm: 'Xuất thân gia đình có nề nếp, danh dự.', Tháng: 'Sự nghiệp trong tổ chức thuận, được trưởng bối nâng đỡ, dễ thăng tiến.', Ngày: 'Nữ: chồng đứng đắn, có trách nhiệm; bản thân sống nguyên tắc.', Giờ: 'Con cái ngoan, có địa vị; hậu vận được kính trọng.' },
+    6: { Năm: 'Tuổi nhỏ chịu áp lực/kỷ luật nghiêm từ gia đình.', Tháng: 'Môi trường làm việc khắc nghiệt, cấp trên nghiêm; hợp ngành đòi hỏi bản lĩnh.', Ngày: 'Người hôn phối cá tính mạnh, quyết liệt; bản thân chịu nhiều áp lực.', Giờ: 'Con cái có chí lớn nhưng khó bảo; về già vẫn nhiều trách nhiệm.' },
+    7: { Năm: 'Xuất thân gia đình có nề nếp, danh dự.', Tháng: 'Sự nghiệp trong tổ chức thuận, được trưởng bối nâng đỡ, dễ thăng tiến.', Ngày: 'Người hôn phối đứng đắn, có trách nhiệm; bản thân sống nguyên tắc.', Giờ: 'Con cái ngoan, có địa vị; hậu vận được kính trọng.' },
     8: { Năm: 'Tuổi thơ có thể xa mẹ hoặc được người khác nuôi dưỡng; sớm có suy nghĩ riêng.', Tháng: 'Làm nghề chuyên môn đặc thù, tiêu chuẩn cao, kiểm tra kỹ.', Ngày: 'Nội tâm sâu, đôi khi cô độc ngay trong hôn nhân.', Giờ: 'Về già thiên về tu tập, nghiên cứu, tâm linh.' },
     9: { Năm: 'Được ông bà, cha mẹ che chở, học hành có nền tảng.', Tháng: 'Có quý nhân nâng đỡ trong công việc; tiêu chuẩn cao, kỹ lưỡng.', Ngày: 'Phối ngẫu chăm sóc, bao dung.', Giờ: 'Đầu tư thận trọng, kiểm tra rất kỹ, chọn sản phẩm bền vững an toàn; con cái hiếu thuận.' }
   };
@@ -553,27 +553,28 @@
   };
 
   // ===== Thập thần theo trụ, giảng kỹ (buổi 17–21): nhóm Tỷ Kiếp, Thực Thương, Tài, Quan Sát, Ấn × trụ Năm, Tháng, Ngày, Giờ
+  // Mỗi ô: [ý chung, riêng cho Tỷ/Thực/Thiên Tài/Thất Sát/Thiên Ấn, riêng cho Kiếp/Thương/Chính Tài/Chính Quan/Chính Ấn]
   T.nhomTru = [
-    ['Họ hàng vừa tương trợ vừa cạnh tranh; Kiếp Tài ở đây còn chịu ảnh hưởng nhiều của chuẩn mực xã hội.',
-     'Tỷ Kiên: hợp thi đấu, làm theo nhóm. Kiếp Tài: hợp quan hệ công chúng, gọi vốn, đầu tư, hợp tác làm ăn (chú ý bản quyền, công lao bị lấy mất).',
-     'Trụ ngày cộng thẳng vào sức của Nhật chủ; hay chi tiền cho người hôn phối.',
-     'Lẽ sống gắn với bạn bè, theo đuổi ước mơ; Kiếp Tài muốn để lại di sản, chi nhiều cho con.'],
-    ['Thực Thần: nhỏ được chăm chút. Thương Quan: được chăm theo cách khác thường, nổi loạn sớm.',
-     'Phát triển bằng tay nghề, ý tưởng; có Thương Quan thì công việc dễ thăng trầm, dễ rắc rối với đồng nghiệp, hợp môi trường mới hơn quan trường.',
-     'Thực Thần: hợp sáng tạo, kiếm tiền từ danh tiếng; phối ngẫu khỏe (trừ khi bị Thiên Ấn đoạt). Thương Quan: cách bày tỏ lạ, cần được thấu hiểu, hay chống đối trong công việc.',
-     'Nội tâm phong phú; gắn với sản phẩm, con cái, học trò.'],
-    ['Chính Tài: gia đình có nền làm ăn. Thiên Tài: người ngoài đem cơ hội đến.',
-     'Chính Tài: chủ động, hợp công việc lương tốt. Thiên Tài: kiếm tiền theo kiểu lạ, hợp mở thị trường.',
-     'Thực tế trong tình cảm, chu cấp cho người hôn phối; Chính Tài muốn ổn định, Thiên Tài thì phối ngẫu đem cơ hội đến.',
-     'Kiếm tiền từ sản phẩm, nhân sự; lo chu cấp cho con.'],
-    ['Chính Quan: hòa nhập tốt. Thất Sát: tuổi nhỏ có áp lực, có thể đạt thành tích bất ngờ.',
-     'Chính Quan: có thành tích, công việc gắn với kiểm tra, xét duyệt (thêm Chính Ấn thì học cao). Thất Sát: cha mẹ, thầy nghiêm; xông xáo.',
-     'Người hôn phối ảnh hưởng lớn đến mình. Thất Sát: tình cảm mãnh liệt, thích đối kháng, sợ rồi mới giữ.',
-     'Dạy con nghiêm, đặt nhiều kỷ luật cho sản phẩm và người dưới.'],
-    ['Học được từ họ hàng, quan tâm đời sống tinh thần. Chính Ấn: dễ gây ấn tượng. Thiên Ấn: tài năng ít được công nhận.',
-     'Học từ bạn bè, đồng nghiệp; hợp việc học thuật, văn thư. Thiên Ấn: làm theo cách khác thường.',
-     'Biết giữ quan hệ. Chính Ấn: hay tự phản tỉnh. Thiên Ấn: tìm kết nối sâu.',
-     'Học được từ con cái, sản phẩm, khoản đầu tư; nuôi con theo hướng đầu tư kiến thức (Thiên Ấn: theo cách lạ).']
+    [['Họ hàng vừa tương trợ vừa cạnh tranh.', '', 'Kiếp Tài ở đây còn chịu ảnh hưởng nhiều của chuẩn mực xã hội.'],
+     ['', 'Hợp thi đấu, làm theo nhóm.', 'Hợp quan hệ công chúng, gọi vốn, đầu tư, hợp tác làm ăn (chú ý bản quyền, công lao bị lấy mất).'],
+     ['Trụ ngày cộng thẳng vào sức của Nhật chủ; hay chi tiền cho người hôn phối.', '', ''],
+     ['Lẽ sống gắn với bạn bè, theo đuổi ước mơ.', '', 'Muốn để lại di sản, chi nhiều cho con.']],
+    [['', 'Nhỏ được chăm chút.', 'Được chăm theo cách khác thường, nổi loạn sớm.'],
+     ['Phát triển bằng tay nghề, ý tưởng.', '', 'Công việc dễ thăng trầm, dễ rắc rối với đồng nghiệp; hợp môi trường mới hơn quan trường.'],
+     ['', 'Hợp sáng tạo, kiếm tiền từ danh tiếng; phối ngẫu khỏe (trừ khi bị Thiên Ấn đoạt).', 'Cách bày tỏ lạ, cần được thấu hiểu; hay chống đối trong công việc.'],
+     ['Nội tâm phong phú; gắn với sản phẩm, con cái, học trò.', '', '']],
+    [['', 'Người ngoài đem cơ hội đến.', 'Gia đình có nền làm ăn.'],
+     ['', 'Kiếm tiền theo kiểu lạ, hợp mở thị trường.', 'Chủ động, hợp công việc lương tốt.'],
+     ['Thực tế trong tình cảm, chu cấp cho người hôn phối.', 'Người hôn phối hay đem cơ hội đến.', 'Muốn mối quan hệ ổn định.'],
+     ['Kiếm tiền từ sản phẩm, nhân sự; lo chu cấp cho con.', '', '']],
+    [['', 'Tuổi nhỏ có áp lực, có thể đạt thành tích bất ngờ.', 'Hòa nhập tốt.'],
+     ['', 'Cha mẹ, thầy nghiêm; xông xáo.', 'Có thành tích, công việc gắn với kiểm tra, xét duyệt (thêm Chính Ấn thì học cao).'],
+     ['Người hôn phối ảnh hưởng lớn đến mình.', 'Tình cảm mãnh liệt, thích đối kháng, sợ rồi mới giữ.', ''],
+     ['Dạy con nghiêm, đặt nhiều kỷ luật cho sản phẩm và người dưới.', '', '']],
+    [['Học được từ họ hàng, quan tâm đời sống tinh thần.', 'Tài năng ít được công nhận.', 'Dễ gây ấn tượng.'],
+     ['Học từ bạn bè, đồng nghiệp; hợp việc học thuật, văn thư.', 'Làm theo cách khác thường.', ''],
+     ['Biết giữ quan hệ.', 'Tìm kết nối sâu.', 'Hay tự phản tỉnh.'],
+     ['Học được từ con cái, sản phẩm, khoản đầu tư.', 'Nuôi con theo cách khác thường.', 'Nuôi con theo hướng đầu tư kiến thức.']]
   ];
   // Kiêu thần đoạt thực theo vị trí (buổi 19)
   T.kieuTru = ['trụ năm: ảnh hưởng tuổi nhỏ, cha mẹ', 'trụ tháng: ảnh hưởng đối tác, công việc', 'trụ ngày: ảnh hưởng tình cảm, nhất là khoảng 30–50 tuổi', 'trụ giờ: khó gần con'];
@@ -639,7 +640,7 @@
   // ===== Sao bổ sung (buổi 22) =====
   T.thanSat['Bạo Bại'] = 'Dễ gặp sự cố bất ngờ, hao tiền vì làm ẩu, cẩu thả; làm ăn nên giữ một khoản dự phòng, bình tâm trước khi quyết. Cũng dùng để xét tuổi người hùn hạp.';
   T.thanSat['Tử Vi'] = 'Được giao quyền lực, địa vị, khiến người khác kính nể; ở trụ giờ là về hậu vận. Năm có sao này dễ được giao trọng trách.';
-  T.thanSat['Long Đức'] = 'Điềm đạm, bình tĩnh xử lý; giảm tai họa đến từ con người và suy nghĩ lệch lạc, giúp hóa giải tai nạn bất ngờ.';
+  T.thanSat['Long Đức'] = 'Điềm đạm, bình tĩnh xử lý; giảm tai họa đến từ con người và suy nghĩ lệch lạc, giúp hóa giải tai nạn bất ngờ. (Vị trí sao theo quy ước thường gặp, bài giảng không nêu cách tính.)';
   T.thanSat['Tiểu Hao'] = 'Hao tiền lắt nhắt (tiền phạt, thuốc men, chi vặt) – nên đặt trước hạn mức chi tiêu.';
   T.thanSat['Bát Tọa'] = 'Gắn với tiếng tăm: danh tiếng hay tai tiếng tùy chi mang sao có bị xung khắc không và ngũ hành tàng trong đó.';
   T.thanSat['Quý Thực'] = 'Thực Thần đồng thời là quý nhân: sức Thực Thần tăng mạnh, dù là hỷ hay kỵ thần cũng trợ lực; hợp lĩnh vực sản xuất.';

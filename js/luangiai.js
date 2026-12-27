@@ -505,14 +505,15 @@
       if (x) pos.push('<b>' + ttName(k) + ' tàng ở chi ' + VI_TRI[i] + '</b> (' + cs.CHI[t.chi] + '): ' + x);
     });
     out += '<h4>Thập thần theo vị trí</h4>' + li(pos);
-    var sau = [], daCo = {};
+    var sau = [];
     ls.tru.forEach(function (t, i) {
       if (!t) return;
-      (i === 2 ? [t.tangCan[0].thapThan] : [t.thapThanCan, t.tangCan[0].thapThan]).forEach(function (k) {
-        var n = Math.floor(k / 2), khoa = n + '-' + i;
-        if (daCo[khoa]) return;
-        daCo[khoa] = 1;
-        sau.push('<b>' + cs.NHOM[n] + ' ở trụ ' + VI_TRI[i] + '</b>: ' + T.nhomTru[n][i]);
+      var ks = (i === 2 ? [t.tangCan[0].thapThan] : [t.thapThanCan, t.tangCan[0].thapThan]).filter(function (k, x, a) { return a.indexOf(k) === x; });
+      ks.map(function (k) { return Math.floor(k / 2); }).filter(function (n, x, a) { return a.indexOf(n) === x; }).forEach(function (n) {
+        var o = T.nhomTru[n][i], cung = ks.filter(function (k) { return Math.floor(k / 2) === n; });
+        var rieng = cung.filter(function (k) { return o[1 + k % 2]; }).map(function (k) { return cung.length > 1 ? ttName(k) + ': ' + o[1 + k % 2] : o[1 + k % 2]; });
+        var chu = [o[0]].concat(rieng).filter(Boolean).join(' ');
+        if (chu) sau.push('<b>' + cung.map(ttName).join(', ') + ' ở trụ ' + VI_TRI[i] + '</b>: ' + chu);
       });
     });
     out += '<h4>Từng trụ theo bài giảng (buổi 17–21)</h4>' + li(sau);
@@ -532,7 +533,7 @@
       });
     });
     if (canAn.length) cb.push('Cách học hợp với bạn theo can đóng vai Ấn: ' + canAn.map(function (c) { return '<b>' + cs.CAN[c] + '</b> – ' + T.hocTheoAn[c]; }).join('; ') + '.');
-    else cb.push('Lá số không có Ấn: thường học qua làm – thử, sai rồi rút ra.');
+    else if (ls.nhom[1] >= 20) cb.push('Không có Ấn mà Thực Thương nhiều (buổi 17): khó tiếp thu qua sách vở, hợp học bằng cách vào việc, va chạm thực tế.');
     ls.nhom.forEach(function (v, n) {
       if (v >= 30) cb.push(T.canBang[n]);
       else if (v < 4 && T.boNhom[n]) cb.push('Nuôi thêm ' + cs.NHOM[n] + ': ' + T.boNhom[n] + '.');
@@ -843,7 +844,7 @@
       if (v >= 32) out.push(tagHanh(i) + ' thừa (' + v.toFixed(0) + '%): chú ý ' + T.hanh[i].coQuan.toLowerCase() + '; hành bị ' + cs.HANH[i] + ' khắc là ' + tagHanh(mod(i + 2, 5)) + ' (' + T.hanh[mod(i + 2, 5)].coQuan.toLowerCase() + ') cũng dễ bị ảnh hưởng.');
       else if (v < 7) out.push(tagHanh(i) + ' thiếu (' + v.toFixed(0) + '%): ' + T.hanh[i].coQuan.toLowerCase() + ' là điểm yếu tiềm ẩn; bổ sung bằng ' + T.hanh[i].hoatDong.toLowerCase() + '.');
     });
-    if (T.canSucKhoe[ls.nhatChu]) out.push('Theo Nhật can <b>' + cs.CAN[ls.nhatChu] + '</b> (lời thầy): ' + T.canSucKhoe[ls.nhatChu] + '.');
+    if (T.canSucKhoe[ls.nhatChu]) out.push('Theo Nhật can <b>' + cs.CAN[ls.nhatChu] + '</b> (lời thầy): ' + (ls.gioiTinh === 'nam' ? T.canSucKhoe[ls.nhatChu].replace(/; với nữ.*/, '') : T.canSucKhoe[ls.nhatChu]) + '.');
     ls.tuongTac.forEach(function (x) {
       if (x.tang !== 'chi') return;
       var t = T.capSucKhoe[x.q.loai + ':' + cs.key(x.x, x.y)];
@@ -938,8 +939,8 @@
         if (loai === 'Lưu niên' && x.b === 2) out.push('<b>Hợp động cung phối ngẫu</b> (video bổ sung 006.3c1): năm có chuyển động rõ trong tình cảm, hôn nhân – người chưa có đôi dễ có người yêu hoặc kết hôn; người đã có gia đình cần để ý những thay đổi trong quan hệ.');
         var hDen = x.q.hanh, hDi = cs.CHI_HANH[ls.tru[x.b].chi], hop = [];
         if (hDen !== undefined && hDen !== null) hop.push(BT.ls.diemHanh(ls, hDen) > 0 ? '“hợp đến” hành ' + cs.HANH[hDen] + ' là hành có lợi' : (BT.ls.diemHanh(ls, hDen) < 0 ? '“hợp đến” hành ' + cs.HANH[hDen] + ' là hành bất lợi' : ''));
-        if (BT.ls.diemHanh(ls, hDi) > 0) hop.push('chữ ' + cs.CHI[ls.tru[x.b].chi] + ' (hành có lợi) bị trói, sức hữu ích giảm – “hợp đi”');
-        if (BT.ls.diemHanh(ls, hDi) < 0) hop.push('chữ ' + cs.CHI[ls.tru[x.b].chi] + ' (hành bất lợi) bị trói, bớt gây hại – “hợp đi”');
+        if (hDi !== hDen && BT.ls.diemHanh(ls, hDi) > 0) hop.push('chữ ' + cs.CHI[ls.tru[x.b].chi] + ' (hành có lợi) bị trói, sức hữu ích giảm – “hợp đi”');
+        if (hDi !== hDen && BT.ls.diemHanh(ls, hDi) < 0) hop.push('chữ ' + cs.CHI[ls.tru[x.b].chi] + ' (hành bất lợi) bị trói, bớt gây hại – “hợp đi”');
         hop = hop.filter(Boolean);
         if (hop.length) out.push('Xét thêm theo video bổ sung 006.3c: ' + hop.join('; ') + '. Lục hợp là lực yếu nhất, sau tam hội, tam hợp, bán tam hợp.');
         if (loai === 'Lưu niên' && x.b === 2 && dg.qh.some(function (z) { return z.tang === 'can' && z.b === 2 && z.q.loai === 'hop'; })) out.push('<b>Thiên địa cùng hợp trụ ngày</b> (video bổ sung 006.3c1): cả can lẫn chi đều hợp – dấu hiệu thời điểm hôn nhân rõ hơn.');
