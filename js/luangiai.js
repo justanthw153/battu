@@ -927,6 +927,20 @@
     var coAn = ls.nhom[4] >= 4 || laAn(ttC) || laAn(ttB) || (dv ? laAn(cs.thapThan(d, dv.can)) || laAn(cs.thapThan(d, cs.TANG_CAN[dv.chi][0][0])) : false);
     return { coAn: coAn, txt: T.satNhuoc.chung + ' ' + (coAn ? T.satNhuoc.coAn : T.satNhuoc.khongAn) + ' ' + T.satNhuoc.lam };
   }
+  // Chữ của vận/năm ghép với lá số (và đại vận) thành đủ bộ tam hợp, tam hội mà riêng lá số chưa có
+  function cucTheoVan(ls, b, dvChi) {
+    var goc = ls.tru.filter(Boolean).map(function (t) { return t.chi; });
+    var tatCa = goc.concat(b, dvChi == null ? [] : [dvChi]), r = [];
+    var du = function (bo, ds) { return bo.slice(0, 3).every(function (c) { return ds.indexOf(c) >= 0; }); };
+    [[cs.TAM_HOP, 'tam hợp'], [cs.TAM_HOI, 'tam hội']].forEach(function (cuc) {
+      cuc[0].forEach(function (bo) {
+        if (bo.slice(0, 3).indexOf(b) < 0 || du(bo, goc) || !du(bo, tatCa)) return;
+        var h = bo[3], diem = BT.ls.diemHanh(ls, h);
+        r.push('<b>Đủ bộ ' + cuc[1] + ' ' + cs.HANH[h] + '</b> (' + bo.slice(0, 3).map(function (c) { return cs.CHI[c]; }).join('–') + ', ghép ' + (dvChi == null ? 'vận' : 'năm, đại vận') + ' với lá số): khí ' + cs.HANH[h] + ' tăng mạnh – ' + (diem > 0 ? 'đây là hành có lợi: làm được nhiều nhưng vẫn dễ đuối sức.' : diem < 0 ? 'đây là hành bất lợi: dễ quá tải, nên tiết chế.' : 'hành trung tính với bạn.'));
+      });
+    });
+    return r;
+  }
   function luanTruVan(ls, s, b, loai) {
     var d = ls.nhatChu, ttC = cs.thapThan(d, s), ttB = cs.thapThan(d, cs.TANG_CAN[b][0][0]);
     var dg = danhGiaTru(ls, s, b), out = [];
@@ -1051,6 +1065,7 @@
     var saoTot = sao.filter(function (x) { return T.saoTot.indexOf(x) >= 0; }), saoXau = sao.filter(function (x) { return T.saoTot.indexOf(x) < 0 && x !== 'Không Vong'; });
     if (saoTot.length) out.push('Cát tinh kích hoạt: <b>' + saoTot.join(', ') + '</b>' + (saoTot.indexOf('Thiên Đức Quý Nhân') >= 0 || saoTot.indexOf('Nguyệt Đức Quý Nhân') >= 0 ? ' – người phối ngẫu hiền hòa hơn, tai họa giảm nhẹ.' : '.'));
     if (saoXau.length) out.push('Sao cần lưu ý: <b>' + saoXau.join(', ') + '</b>' + (saoXau.indexOf('Dịch Mã') >= 0 ? ' – có di chuyển, thay đổi.' : '') + (saoXau.indexOf('Đào Hoa') >= 0 ? ' – duyên tình cảm, sức hút tăng.' : '') + (saoXau.indexOf('Kiếp Sát') >= 0 ? ' – cẩn thận sự cố nhanh, mất mát.' : ''));
+    if (loai === 'Đại vận') out = out.concat(cucTheoVan(ls, b));
     return { dg: dg, out: boTrung(khongLap(out)), ttC: ttC, ttB: ttB };
   }
 
@@ -1097,7 +1112,7 @@
     h += p('Tuổi: ' + (nam - ls.input.y) + ' (tuổi mụ ' + (nam - ls.input.y + 1) + ')' + (dv ? ' · đang trong đại vận ' + gz(dv.can, dv.chi) + ' (' + ttName(dv.thapThanCan) + ')' : ' · chưa khởi đại vận (vận tiểu nhi)') + '.');
     var tv = tieuVan(ls, nam);
     if (tv) h += p('Tiểu vận (video bổ sung 001f, tính từ trụ giờ theo tuổi mụ): <b>' + gz(tv.can, tv.chi) + '</b> – ' + ttName(tv.tt) + '. Tiểu vận bổ sung cho lưu niên, nhất là lúc chưa khởi đại vận.');
-    var them = [];
+    var them = cucTheoVan(ls, tn.chi, dv ? dv.chi : null);
     var sat = satKhiNhuoc(ls, tn.can, tn.chi, dv);
     if (sat) them.push(sat.txt);
     if (tamTai(ls, tn.chi)) them.push('<b>Năm Tam tai</b> theo chi năm sinh: nên thận trọng các việc lớn, giữ sức khỏe, tránh liều lĩnh.');
