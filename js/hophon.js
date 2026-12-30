@@ -342,10 +342,10 @@
       else if (k === 'AdoB') t += nA + ' đang vận thuận, ' + nB + ' đang vận khó – ' + nA + ' nên làm trụ cột, nâng đỡ và kiên nhẫn với ' + nB + '.';
       else if (k === 'cungThuan') t += 'cả hai cùng vận thuận – giai đoạn tốt để cùng xây dựng điều lớn (' + (loai === 'honphoi' ? 'nhà cửa, con cái, tài sản chung' : loai === 'laman' ? 'mở rộng, đầu tư dài hạn' : 'dự án chung') + ').';
       else t += 'vận của hai người ở mức bình ổn.';
-      if (coXung) t += '<br><i>Lưu ý: ' + g.hits.join('; ') + '. Mâu thuẫn kiểu này dễ âm ỉ kéo dài cả giai đoạn – nên chủ động trò chuyện, đặt quy ước chung và nhường nhau ở đúng lĩnh vực bị ảnh hưởng.</i>';
+      if (coXung) t += '<br><i>Lưu ý: ' + g.hits.join('; ') + '.</i>';
       if (k !== 'binh' || coXung) lk.push(t);
     });
-    h += lk.length ? '<h4>Lời khuyên theo giai đoạn</h4><ul>' + lk.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>' : '<p>Trong 30 năm tới vận trình của hai người tương đối bình ổn, không có giai đoạn đối lập rõ rệt.</p>';
+    h += lk.length ? '<h4>Lời khuyên theo giai đoạn</h4><ul>' + lk.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>' + (lk.join('').indexOf('<i>Lưu ý:') >= 0 ? '<p>Các va chạm ghi ở mục “Lưu ý” dễ âm ỉ kéo dài cả giai đoạn – nên chủ động trò chuyện, đặt quy ước chung và nhường nhau ở đúng lĩnh vực bị ảnh hưởng.</p>' : '') : '<p>Trong 30 năm tới vận trình của hai người tương đối bình ổn, không có giai đoạn đối lập rõ rệt.</p>';
     h += '<p class="mota">Đại vận ảnh hưởng xu hướng 10 năm; lưu niên là “thời tiết” từng năm. Vận của người này xung trụ ngày của người kia thường cho thấy giai đoạn một người vô tình tạo áp lực lên người còn lại.</p>';
     return h;
   }

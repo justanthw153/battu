@@ -28,6 +28,24 @@
       }).join(' ');
     });
   }
+  // Một đoạn giải thích dài chỉ in lần đầu; các dòng sau giữ phần riêng của mình
+  function boTrung(arr) {
+    var cau = [T.canXung, T.canHopGhiChu, T.canHopNgoai].concat(Object.keys(T.tru).map(function (k) { return T.tru[k].van; }), Object.keys(T.canHopVan).map(function (k) { return T.canHopVan[k]; }));
+    [T.lucHop, T.xung, T.hai, T.pha, T.hinh].forEach(function (b) { Object.keys(b || {}).forEach(function (k) { cau.push(b[k]); }); });
+    cau.push(T.tuHinh, T.thienKhac, T.phucNgam);
+    Object.keys(T.tamHop).forEach(function (k) { cau.push(T.tamHop[k]); });
+    Object.keys(T.canHop).forEach(function (k) { cau.push(T.canHop[k]); });
+    var co = {};
+    return arr.map(function (x) {
+      cau.forEach(function (c) {
+        if (!c || x.indexOf(c) < 0) return;
+        if (co[c]) x = x.split(c).join('').replace(/ {2,}/g, ' ').trim(); else co[c] = 1;
+      });
+      return x;
+    });
+  }
+  // Bỏ hẳn những dòng giống hệt nhau (hai trụ cùng một chữ cho ra cùng một câu)
+  function khongLap(arr) { return arr.filter(function (x, i) { return arr.indexOf(x) === i; }); }
   function li(arr) { arr = boLap(arr); return arr.length ? '<ul>' + arr.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>' : ''; }
   function sec(id, tieuDe, noiDung, moTa) {
     return '<section class="card luan" id="' + id + '"><h2>' + tieuDe + '</h2>' + (moTa ? '<p class="mota">' + moTa + '</p>' : '') + noiDung + '</section>';
@@ -479,7 +497,7 @@
     var nhomCua = function (k) { return Math.floor(k / 2); };
     for (var n = 0; n < 5; n++) {
       if (ls.nhom[n] >= 4) continue;
-      var dong = '<b>Thiếu ' + cs.NHOM[n] + '</b>: ' + T.thieuNhom[n];
+      var dong = '<b>Thiếu ' + cs.NHOM[n] + '</b>: ' + (ls.gioiTinh === 'nam' ? T.thieuNhom[n].replace(/ Với nữ:.*$/, '') : T.thieuNhom[n]);
       var van = ls.daiVan.ds.filter(function (v) { return nhomCua(cs.thapThan(ls.nhatChu, v.can)) === n || nhomCua(cs.thapThan(ls.nhatChu, cs.TANG_CAN[v.chi][0][0])) === n; });
       dong += van.length ? ' Đại vận có gặp lại nhóm này (' + van.map(function (v) { return cs.CAN[v.can] + ' ' + cs.CHI[v.chi] + ' từ ' + v.namBatDau; }).join(', ') + ') – giai đoạn đó được bù cả sự việc, cơ hội.' : ' Đại vận cũng hầu như không gặp lại nên đây là điểm cần chủ động bổ sung bằng lối sống, hoạt động thuộc hành tương ứng.';
       var canBu = [];
@@ -628,14 +646,16 @@
     var qh = ls.tuongTac;
     if (qh.length) {
       out += '<h4>Tương tác giữa các trụ</h4><div class="qh-list">';
-      qh.forEach(function (x) {
+      var moTa = boTrung(qh.map(moTaQuanHe)), daAnh = {};
+      qh.forEach(function (x, iq) {
         var noi = x.tang === 'cuc' ? 'Toàn cục' : (VI_TRI[x.a] + ' – ' + VI_TRI[x.b]);
         var linhVuc = '';
         if (x.tang !== 'cuc' && lopQuanHe(x.q) === 'xau') {
           var ds = [x.a, x.b].map(function (i) { return { 0: 'gốc gác – cha mẹ', 1: 'công việc – cấp trên – anh em', 2: 'bản thân – hôn phối', 3: 'con cái – thành quả – nội tâm' }[i]; });
-          linhVuc = ' <i>Ảnh hưởng tới: ' + ds.join(' và ') + '.</i>';
+          if (!daAnh[ds.join()]) linhVuc = ' <i>Ảnh hưởng tới: ' + ds.join(' và ') + '.</i>';
+          daAnh[ds.join()] = 1;
         }
-        out += '<div class="qh ' + lopQuanHe(x.q) + '"><span class="qh-tag">' + nhanQuanHe(x.q) + '</span> <b>' + noi + '</b>' + p(moTaQuanHe(x) + linhVuc) + '</div>';
+        out += '<div class="qh ' + lopQuanHe(x.q) + '"><span class="qh-tag">' + nhanQuanHe(x.q) + '</span> <b>' + noi + '</b>' + ((moTa[iq] + linhVuc).trim() ? p(moTa[iq] + linhVuc) : '') + '</div>';
       });
       out += '</div>';
       var coHinh = qh.some(function (x) { return x.q.loai === 'hinh' || x.q.loai === 'tamhinh'; });
@@ -1031,7 +1051,7 @@
     var saoTot = sao.filter(function (x) { return T.saoTot.indexOf(x) >= 0; }), saoXau = sao.filter(function (x) { return T.saoTot.indexOf(x) < 0 && x !== 'Không Vong'; });
     if (saoTot.length) out.push('Cát tinh kích hoạt: <b>' + saoTot.join(', ') + '</b>' + (saoTot.indexOf('Thiên Đức Quý Nhân') >= 0 || saoTot.indexOf('Nguyệt Đức Quý Nhân') >= 0 ? ' – người phối ngẫu hiền hòa hơn, tai họa giảm nhẹ.' : '.'));
     if (saoXau.length) out.push('Sao cần lưu ý: <b>' + saoXau.join(', ') + '</b>' + (saoXau.indexOf('Dịch Mã') >= 0 ? ' – có di chuyển, thay đổi.' : '') + (saoXau.indexOf('Đào Hoa') >= 0 ? ' – duyên tình cảm, sức hút tăng.' : '') + (saoXau.indexOf('Kiếp Sát') >= 0 ? ' – cẩn thận sự cố nhanh, mất mát.' : ''));
-    return { dg: dg, out: out, ttC: ttC, ttB: ttB };
+    return { dg: dg, out: boTrung(khongLap(out)), ttC: ttC, ttB: ttB };
   }
 
   function daiVan(ls) {

@@ -11,7 +11,7 @@
 
   // Xuất / nhập: để không mất lá số khi xóa dữ liệu trình duyệt hoặc đổi máy
   var KEY_NK = 'battu.nhatky.v1';
-  function idLa(i) { return i.ten + '|' + i.y + i.m + i.d + i.h + i.mi; }
+  function idLa(i) { return [i.ten, i.gioiTinh, i.y, i.m, i.d, i.khongGio ? '' : i.h, i.khongGio ? '' : i.mi].join('|'); }
   function docNK() { try { return JSON.parse(localStorage.getItem(KEY_NK) || '{}') || {}; } catch (e) { return {}; } }
   function baoDS(t) { $('ds-msg').textContent = t; $('ds-msg').hidden = !t; }
   function xuatFile() {
@@ -29,7 +29,7 @@
     f.text().then(function (t) {
       var x = null; try { x = BT.hn.locFile(JSON.parse(t)); } catch (e) { }
       if (!x) { baoDS('File này không phải file xuất từ app Bát Tự An Thư.'); return; }
-      var ds = luuDS(), co = ds.map(function (d) { return d.id; }), them = 0, thua = 0;
+      var ds = luuDS(), co = ds.map(function (d) { return idLa(d.input); }), them = 0, thua = 0;
       x.laSo.forEach(function (i) { var id = idLa(i); if (co.indexOf(id) >= 0) return; if (ds.length >= 50) { thua++; return; } ds.push({ id: id, input: i }); co.push(id); them++; });
       var nk = docNK(), suKien = BT.hn.gopNhatKy(nk, x.nhatKy);
       try { localStorage.setItem(KEY, JSON.stringify(ds)); localStorage.setItem(KEY_NK, JSON.stringify(nk)); } catch (e) { baoDS('Trình duyệt không cho lưu nên chưa nhập được.'); return; }
@@ -38,15 +38,26 @@
     }, function () { baoDS('Không đọc được file.'); });
   }
 
+  function ngayCo(y, m, d) { var x = new Date(Date.UTC(y, m - 1, d)); return x.getUTCMonth() === m - 1 && x.getUTCDate() === d; }
+  // Âm lịch: đổi sang dương rồi đổi ngược lại, lệch nghĩa là tháng đó không có ngày ấy
+  function amSangDuong(d, m, y, nhuan, tz) {
+    var s = BT.lich.lunar2Solar(d, m, y, nhuan, tz);
+    if (!s) return null;
+    var a = BT.lich.solar2Lunar(s.d, s.m, s.y, tz);
+    return a.d === d && a.m === m && a.y === y && a.leap === nhuan ? s : null;
+  }
+
   function docForm() {
     var lich = document.querySelector('input[name=lich]:checked').value;
     var d = +$('f-ngay').value, m = +$('f-thang').value, y = +$('f-nam').value;
     var tz = +$('f-tz').value;
     if (lich === 'am') {
-      var s = BT.lich.lunar2Solar(d, m, y, $('f-nhuan').checked ? 1 : 0, tz);
-      if (!s) { alert('Ngày âm lịch không hợp lệ (tháng nhuận không tồn tại?).'); return null; }
+      var s = amSangDuong(d, m, y, $('f-nhuan').checked ? 1 : 0, tz);
+      if (!s) { alert('Ngày âm lịch không hợp lệ (tháng không có ngày đó, hoặc không có tháng nhuận này).'); return null; }
       d = s.d; m = s.m; y = s.y;
     }
+    if (!$('f-khonggio').checked && $('f-gio').value === '') { alert('Hãy nhập giờ sinh, hoặc tích "Không rõ giờ sinh".'); return null; }
+    if (lich !== 'am' && !ngayCo(y, m, d)) { alert('Ngày ' + d + '/' + m + '/' + y + ' không có trong lịch dương.'); return null; }
     return {
       ten: $('f-ten').value.trim().slice(0, 60), gioiTinh: document.querySelector('input[name=gt]:checked').value,
       y: y, m: m, d: d, h: +$('f-gio').value, mi: +$('f-phut').value, tz: tz,
@@ -138,8 +149,8 @@
     if (nay < ls.daiVan.ds[0].namBatDau) idx = 0;
     chonDaiVan(idx);
     $('b-luu').onclick = function () {
-      var ds = luuDS(), id = inp.ten + '|' + inp.y + inp.m + inp.d + inp.h + inp.mi;
-      ds = ds.filter(function (x) { return x.id !== id; });
+      var ds = luuDS(), id = idLa(inp);
+      ds = ds.filter(function (x) { return idLa(x.input) !== id; });
       ds.unshift({ id: id, input: inp });
       ghiDS(ds.slice(0, 50)); veDS();
     };
@@ -187,7 +198,7 @@
   function docFormB() {
     var d = +$('h-ngay').value, m = +$('h-thang').value, y = +$('h-nam').value, tz = +$('f-tz').value;
     if (document.querySelector('input[name=hlich]:checked').value === 'am') {
-      var s = BT.lich.lunar2Solar(d, m, y, $('h-nhuan').checked ? 1 : 0, tz);
+      var s = amSangDuong(d, m, y, $('h-nhuan').checked ? 1 : 0, tz);
       if (!s) { alert('Ngày âm lịch của người thứ hai không hợp lệ.'); return null; }
       d = s.d; m = s.m; y = s.y;
     }
@@ -214,7 +225,7 @@
     if (trong.length) { msg('⚠ Vui lòng nhập đủ ngày, tháng, năm sinh' + (trong.indexOf('giờ') >= 0 ? ' và giờ phút (hoặc tích "Không rõ giờ sinh")' : '') + ' của người thứ hai.'); return; }
     var inp = docFormB(); // chọn từ danh sách đã điền sẵn vào form
     if (!inp) return;
-    if (inp.y < 1900 || inp.y > 2100 || inp.d < 1 || inp.d > 31 || inp.m < 1 || inp.m > 12) { msg('⚠ Ngày tháng năm chưa hợp lệ (năm trong khoảng 1900–2100).'); return; }
+    if (inp.y < 1900 || inp.y > 2100 || !ngayCo(inp.y, inp.m, inp.d) || (!inp.khongGio && !(inp.h >= 0 && inp.h <= 23 && inp.mi >= 0 && inp.mi <= 59))) { msg('⚠ Ngày hoặc giờ sinh chưa hợp lệ (năm trong khoảng 1900–2100).'); return; }
     msg('');
     try {
       var B = BT.ls.lapLaSo(inp), old = $('hop-khac');
@@ -236,8 +247,8 @@
       };
       ganNav();
       $('b-luu-b').onclick = function () {
-        var ds = luuDS(), id = inp.ten + '|' + inp.y + inp.m + inp.d + inp.h + inp.mi;
-        ds = ds.filter(function (x) { return x.id !== id; });
+        var ds = luuDS(), id = idLa(inp);
+        ds = ds.filter(function (x) { return idLa(x.input) !== id; });
         ds.unshift({ id: id, input: inp }); ghiDS(ds.slice(0, 50)); veDS();
         this.textContent = '✓ Đã lưu'; this.disabled = true;
       };
